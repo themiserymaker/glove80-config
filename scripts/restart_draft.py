@@ -181,12 +181,12 @@ def main(src, dst):
         dv[i] = copy.deepcopy(NONE)
     dv[68] = kp("EQUAL")
     dv[75] = kp("SLASH")
-    dv[53] = custom("&mo LAYER_Cursor", label="Cursor", icon="tb-activity", background=THUMB,
-                    description="Hold for Cursor layer.")
+    dv[53] = copy.deepcopy(NONE)  # free: to be decided
     dv[55] = custom("&tog LAYER_Dofus_base", label="Dofus", background=THUMB,
                     description="Toggle the Dofus layer.")
     dv[56] = kp("MINUS")
-    dv[69] = copy.deepcopy(NONE)  # free: to be decided
+    dv[69] = custom("&space LAYER_Cursor SPACE", label="Space", icon="tb-activity", background=THUMB,
+                    description="Hold for Cursor layer. Tap for Spacebar.")
     dv[70] = custom("&thumb LAYER_Digits TAB", label="Tab", icon="tb-numbers", background=THUMB,
                     description="Hold for Digits layer. Tap for Tab.")
     dv[73] = custom("&thumb LAYER_Digits BACKSPACE", label="Bksp", icon="tb-numbers", background=THUMB,
