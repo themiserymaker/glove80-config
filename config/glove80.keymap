@@ -227,7 +227,7 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x000000
           &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
           &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x6A19FF
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
           &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
         layer-id = <LAYER_Dvorak>;
@@ -269,7 +269,7 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0x000000 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
           &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
         layer-id = <LAYER_LeftPinky>;
@@ -283,7 +283,7 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFF1930 &ug 0x000000 &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
           &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
         layer-id = <LAYER_LeftRingy>;
@@ -297,7 +297,7 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFF1930 &ug 0x1997FF &ug 0x000000 &ug 0xFFC619 &ug 0xFFFFFF
           &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
         layer-id = <LAYER_LeftMiddy>;
@@ -311,7 +311,7 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0x000000 &ug 0xFFFFFF
           &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
           &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
         layer-id = <LAYER_LeftIndex>;
@@ -427,6 +427,20 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
         layer-id = <LAYER_Function>;
+      };
+
+      rgb_Symbol {
+        bindings = <
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x000000
+        >;
+        layer-id = <LAYER_Symbol>;
       };
 
       rgb_System {
@@ -1013,8 +1027,7 @@
   #define KEY_LH_C4R6 LPAR
   #define KEY_LH_C3R6 RPAR
   #define KEY_LH_C2R6 EQUAL
-  #define KEY_LH_T4 SPACE
-  #define LAY_LH_T4 LAYER_Symbol
+  #define KEY_LH_T4 0
   #define KEY_LH_T5 TAB
   #define LAY_LH_T5 LAYER_Digits
   #define KEY_LH_T6 0
@@ -10477,7 +10490,7 @@ macros {
 
         layer_Dvorak {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp SQT  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SEMI  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &mo LAYER_Cursor  &none  &tog LAYER_Dofus_base  &kp MINUS  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &magic LAYER_Magic 0  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Symbol SPACE  &thumb LAYER_Digits TAB  &mo LAYER_Number  &none  &thumb LAYER_Digits BACKSPACE  &space LAYER_Symbol SPACE  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &magic LAYER_Magic 0
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp SQT  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SEMI  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &mo LAYER_Cursor  &none  &tog LAYER_Dofus_base  &kp MINUS  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &magic LAYER_Magic 0  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &none  &thumb LAYER_Digits TAB  &mo LAYER_Number  &none  &thumb LAYER_Digits BACKSPACE  &space LAYER_Symbol SPACE  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &magic LAYER_Magic 0
             >;
         };
 
@@ -10495,25 +10508,25 @@ macros {
 
         layer_LeftPinky {
             bindings = <
-&left_pinky_tap KEY_LH_C6R1  &left_pinky_tap KEY_LH_C5R1  &left_pinky_tap KEY_LH_C4R1  &left_pinky_tap KEY_LH_C3R1  &left_pinky_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R2  &left_pinky_tap KEY_LH_C5R2  &left_pinky_tap KEY_LH_C4R2  &left_pinky_tap KEY_LH_C3R2  &left_pinky_tap KEY_LH_C2R2  &left_pinky_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R3  &left_pinky_tap KEY_LH_C5R3  &left_pinky_tap KEY_LH_C4R3  &left_pinky_tap KEY_LH_C3R3  &left_pinky_tap KEY_LH_C2R3  &left_pinky_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R4  &none  &LeftPinkyRingy  &LeftPinkyMiddy  &LeftPinkyIndex  &left_pinky_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_pinky_tap KEY_LH_C5R5  &left_pinky_tap KEY_LH_C4R5  &left_pinky_tap KEY_LH_C3R5  &left_pinky_tap KEY_LH_C2R5  &left_pinky_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_pinky_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C5R6  &left_pinky_tap KEY_LH_C4R6  &left_pinky_tap KEY_LH_C3R6  &left_pinky_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_pinky_tap KEY_LH_C6R1  &left_pinky_tap KEY_LH_C5R1  &left_pinky_tap KEY_LH_C4R1  &left_pinky_tap KEY_LH_C3R1  &left_pinky_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R2  &left_pinky_tap KEY_LH_C5R2  &left_pinky_tap KEY_LH_C4R2  &left_pinky_tap KEY_LH_C3R2  &left_pinky_tap KEY_LH_C2R2  &left_pinky_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R3  &left_pinky_tap KEY_LH_C5R3  &left_pinky_tap KEY_LH_C4R3  &left_pinky_tap KEY_LH_C3R3  &left_pinky_tap KEY_LH_C2R3  &left_pinky_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R4  &none  &LeftPinkyRingy  &LeftPinkyMiddy  &LeftPinkyIndex  &left_pinky_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_pinky_tap KEY_LH_C5R5  &left_pinky_tap KEY_LH_C4R5  &left_pinky_tap KEY_LH_C3R5  &left_pinky_tap KEY_LH_C2R5  &left_pinky_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_pinky_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C5R6  &left_pinky_tap KEY_LH_C4R6  &left_pinky_tap KEY_LH_C3R6  &left_pinky_tap KEY_LH_C2R6  &left_pinky_tap KEY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_LeftRingy {
             bindings = <
-&left_ringy_tap KEY_LH_C6R1  &left_ringy_tap KEY_LH_C5R1  &left_ringy_tap KEY_LH_C4R1  &left_ringy_tap KEY_LH_C3R1  &left_ringy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R2  &left_ringy_tap KEY_LH_C5R2  &left_ringy_tap KEY_LH_C4R2  &left_ringy_tap KEY_LH_C3R2  &left_ringy_tap KEY_LH_C2R2  &left_ringy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R3  &left_ringy_tap KEY_LH_C5R3  &left_ringy_tap KEY_LH_C4R3  &left_ringy_tap KEY_LH_C3R3  &left_ringy_tap KEY_LH_C2R3  &left_ringy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R4  &LeftRingyPinky  &none  &LeftRingyMiddy  &LeftRingyIndex  &left_ringy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_ringy_tap KEY_LH_C5R5  &left_ringy_tap KEY_LH_C4R5  &left_ringy_tap KEY_LH_C3R5  &left_ringy_tap KEY_LH_C2R5  &left_ringy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_ringy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C5R6  &left_ringy_tap KEY_LH_C4R6  &left_ringy_tap KEY_LH_C3R6  &left_ringy_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_ringy_tap KEY_LH_C6R1  &left_ringy_tap KEY_LH_C5R1  &left_ringy_tap KEY_LH_C4R1  &left_ringy_tap KEY_LH_C3R1  &left_ringy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R2  &left_ringy_tap KEY_LH_C5R2  &left_ringy_tap KEY_LH_C4R2  &left_ringy_tap KEY_LH_C3R2  &left_ringy_tap KEY_LH_C2R2  &left_ringy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R3  &left_ringy_tap KEY_LH_C5R3  &left_ringy_tap KEY_LH_C4R3  &left_ringy_tap KEY_LH_C3R3  &left_ringy_tap KEY_LH_C2R3  &left_ringy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R4  &LeftRingyPinky  &none  &LeftRingyMiddy  &LeftRingyIndex  &left_ringy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_ringy_tap KEY_LH_C5R5  &left_ringy_tap KEY_LH_C4R5  &left_ringy_tap KEY_LH_C3R5  &left_ringy_tap KEY_LH_C2R5  &left_ringy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_ringy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C5R6  &left_ringy_tap KEY_LH_C4R6  &left_ringy_tap KEY_LH_C3R6  &left_ringy_tap KEY_LH_C2R6  &left_ringy_tap KEY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_LeftMiddy {
             bindings = <
-&left_middy_tap KEY_LH_C6R1  &left_middy_tap KEY_LH_C5R1  &left_middy_tap KEY_LH_C4R1  &left_middy_tap KEY_LH_C3R1  &left_middy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R2  &left_middy_tap KEY_LH_C5R2  &left_middy_tap KEY_LH_C4R2  &left_middy_tap KEY_LH_C3R2  &left_middy_tap KEY_LH_C2R2  &left_middy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R3  &left_middy_tap KEY_LH_C5R3  &left_middy_tap KEY_LH_C4R3  &left_middy_tap KEY_LH_C3R3  &left_middy_tap KEY_LH_C2R3  &left_middy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R4  &LeftMiddyPinky  &LeftMiddyRingy  &none  &LeftMiddyIndex  &left_middy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_middy_tap KEY_LH_C5R5  &left_middy_tap KEY_LH_C4R5  &left_middy_tap KEY_LH_C3R5  &left_middy_tap KEY_LH_C2R5  &left_middy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_middy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C5R6  &left_middy_tap KEY_LH_C4R6  &left_middy_tap KEY_LH_C3R6  &left_middy_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_middy_tap KEY_LH_C6R1  &left_middy_tap KEY_LH_C5R1  &left_middy_tap KEY_LH_C4R1  &left_middy_tap KEY_LH_C3R1  &left_middy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R2  &left_middy_tap KEY_LH_C5R2  &left_middy_tap KEY_LH_C4R2  &left_middy_tap KEY_LH_C3R2  &left_middy_tap KEY_LH_C2R2  &left_middy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R3  &left_middy_tap KEY_LH_C5R3  &left_middy_tap KEY_LH_C4R3  &left_middy_tap KEY_LH_C3R3  &left_middy_tap KEY_LH_C2R3  &left_middy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R4  &LeftMiddyPinky  &LeftMiddyRingy  &none  &LeftMiddyIndex  &left_middy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_middy_tap KEY_LH_C5R5  &left_middy_tap KEY_LH_C4R5  &left_middy_tap KEY_LH_C3R5  &left_middy_tap KEY_LH_C2R5  &left_middy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_middy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C5R6  &left_middy_tap KEY_LH_C4R6  &left_middy_tap KEY_LH_C3R6  &left_middy_tap KEY_LH_C2R6  &left_middy_tap KEY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_LeftIndex {
             bindings = <
-&left_index_tap KEY_LH_C6R1  &left_index_tap KEY_LH_C5R1  &left_index_tap KEY_LH_C4R1  &left_index_tap KEY_LH_C3R1  &left_index_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R2  &left_index_tap KEY_LH_C5R2  &left_index_tap KEY_LH_C4R2  &left_index_tap KEY_LH_C3R2  &left_index_tap KEY_LH_C2R2  &left_index_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R3  &left_index_tap KEY_LH_C5R3  &left_index_tap KEY_LH_C4R3  &left_index_tap KEY_LH_C3R3  &left_index_tap KEY_LH_C2R3  &left_index_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R4  &LeftIndexPinky  &LeftIndexRingy  &LeftIndexMiddy  &none  &left_index_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_index_tap KEY_LH_C5R5  &left_index_tap KEY_LH_C4R5  &left_index_tap KEY_LH_C3R5  &left_index_tap KEY_LH_C2R5  &left_index_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_index_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C5R6  &left_index_tap KEY_LH_C4R6  &left_index_tap KEY_LH_C3R6  &left_index_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_index_tap KEY_LH_C6R1  &left_index_tap KEY_LH_C5R1  &left_index_tap KEY_LH_C4R1  &left_index_tap KEY_LH_C3R1  &left_index_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R2  &left_index_tap KEY_LH_C5R2  &left_index_tap KEY_LH_C4R2  &left_index_tap KEY_LH_C3R2  &left_index_tap KEY_LH_C2R2  &left_index_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R3  &left_index_tap KEY_LH_C5R3  &left_index_tap KEY_LH_C4R3  &left_index_tap KEY_LH_C3R3  &left_index_tap KEY_LH_C2R3  &left_index_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R4  &LeftIndexPinky  &LeftIndexRingy  &LeftIndexMiddy  &none  &left_index_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_index_tap KEY_LH_C5R5  &left_index_tap KEY_LH_C4R5  &left_index_tap KEY_LH_C3R5  &left_index_tap KEY_LH_C2R5  &left_index_tap KEY_LH_C1R5  &mo LAY_LH_T1  &mo LAY_LH_T2  &left_index_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C5R6  &left_index_tap KEY_LH_C4R6  &left_index_tap KEY_LH_C3R6  &left_index_tap KEY_LH_C2R6  &left_index_tap KEY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
@@ -10567,7 +10580,7 @@ macros {
 
         layer_Symbol {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp LS(N5)  &kp GRAVE  &kp LS(N9)  &kp LS(N0)  &kp SEMI  &kp COMMA  &kp COMMA  &kp SEMI  &kp LS(N0)  &kp LS(N9)  &kp GRAVE  &kp LS(N5)  &kp LS(N1)  &kp LBKT  &kp LS(LBKT)  &kp LS(RBKT)  &kp RBKT  &kp LS(FSLH)  &kp LS(FSLH)  &kp RBKT  &kp LS(RBKT)  &kp LS(LBKT)  &kp LBKT  &kp LS(N1)  &kp LS(N3)  &kp LS(N6)  &kp EQUAL  &kp LS(MINUS)  &kp LS(N4)  &kp LS(N8)  &kp LS(N8)  &kp LS(N4)  &kp LS(MINUS)  &kp EQUAL  &kp LS(N6)  &kp LS(N3)  &kp LS(GRAVE)  &kp LS(COMMA)  &kp LS(BSLH)  &kp MINUS  &kp LS(DOT)  &kp FSLH  &kp BSLH  &kp DOT  &kp LS(N8)  &kp LS(N8)  &kp DOT  &kp BSLH  &kp FSLH  &kp LS(DOT)  &kp MINUS  &kp LS(BSLH)  &kp LS(COMMA)  &kp LS(GRAVE)  &dot_dot  &kp LS(N7)  &kp SQT  &kp LS(SQT)  &kp LS(EQUAL)  &tog LAYER_Symbol  &kp LS(SEMI)  &kp LS(N2)  &kp LS(N2)  &kp LS(SEMI)  &tog LAYER_Symbol  &kp LS(EQUAL)  &kp LS(SQT)  &kp SQT  &kp LS(N7)  &dot_dot
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp GRAVE  &kp LS(N9)  &kp LS(N0)  &kp SEMI  &kp COMMA  &none  &none  &none  &none  &none  &none  &kp LS(N1)  &kp LBKT  &kp LS(LBKT)  &kp LS(RBKT)  &kp RBKT  &kp LS(FSLH)  &kp DOT  &kp DEL  &kp LS(TAB)  &kp INS  &kp ESC  &none  &kp LS(N3)  &kp LS(N6)  &kp EQUAL  &kp LS(MINUS)  &kp LS(N4)  &kp LS(N8)  &kp COMMA  &kp BSPC  &kp TAB  &kp SPACE  &kp RET  &triple_backtick  &kp LS(GRAVE)  &kp LS(COMMA)  &kp LS(BSLH)  &kp MINUS  &kp LS(DOT)  &kp FSLH  &kp BSLH  &kp DOT  &kp LS(N8)  &none  &none  &none  &kp SEMI  &kp LS(SINGLE_QUOTE)  &kp SQT  &kp GRAVE  &kp BSLH  &trans  &dot_dot  &kp LS(N7)  &kp SQT  &kp LS(SQT)  &kp LS(EQUAL)  &kp LS(N5)  &kp LS(SEMI)  &kp LS(N2)  &none  &none  &tog LAYER_Symbol  &kp RIGHT_INDEX_MOD  &kp RIGHT_MIDDY_MOD  &kp RIGHT_RINGY_MOD  &kp RIGHT_PINKY_MOD  &none
             >;
         };
 

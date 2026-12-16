@@ -2,7 +2,7 @@
 """Restart draft: turn an editor export into the slimmed-down Dvorak layout.
 
 Removes unused layers (remapping numeric layer references), rewrites the
-Dvorak base, Number (digits), and mirrors Symbol onto both hands.
+Dvorak base and adds Digits; Symbol stays as Engrammer ships it.
 """
 import copy
 import json
@@ -19,7 +19,6 @@ def mirror(i):
     for lo, hi, s in ((0, 9, 9), (10, 21, 31), (22, 33, 55), (34, 45, 79), (46, 63, 109), (64, 79, 143)):
         if lo <= i <= hi:
             return s - i
-LEFT = [*range(0, 5), *range(10, 16), *range(22, 28), *range(34, 40), *range(46, 55), *range(64, 72)]
 
 NONE = {"value": "&none"}
 TRANS = {"value": "&trans"}
@@ -187,7 +186,7 @@ def main(src, dst):
     dv[55] = custom("&tog LAYER_Dofus_base", label="Dofus", background=THUMB,
                     description="Toggle the Dofus layer.")
     dv[56] = kp("MINUS")
-    dv[69] = copy.deepcopy(dv[74])  # Space / Symbol on both thumbs
+    dv[69] = copy.deepcopy(NONE)  # free: to be decided
     dv[70] = custom("&thumb LAYER_Digits TAB", label="Tab", icon="tb-numbers", background=THUMB,
                     description="Hold for Digits layer. Tap for Tab.")
     dv[73] = custom("&thumb LAYER_Digits BACKSPACE", label="Bksp", icon="tb-numbers", background=THUMB,
@@ -207,14 +206,6 @@ def main(src, dst):
         num[pos] = copy.deepcopy(TRANS)
     layers["Digits"] = num
 
-    # Symbol: left half mirrored onto the right half; both Space keys hold it.
-    sym = layers["Symbol"]
-    for pos in LEFT:
-        sym[mirror(pos)] = copy.deepcopy(sym[pos])
-    # % sat on the left Space key, which now holds Symbol: move it to the free pinky corners.
-    percent = {"value": "&kp", "params": [{"value": "LS", "params": [{"value": "N5"}]}]}
-    sym[10] = copy.deepcopy(percent)
-    sym[21] = copy.deepcopy(percent)
 
     # Magic: base layer selectors, no Factory/Typing toggles.
     mg = layers["Magic"]
