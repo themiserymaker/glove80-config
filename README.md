@@ -7,31 +7,43 @@ reported to the host.
 ## Manifest
 
 ```
-Layout Editor (web) ── export .json + .keymap ──▶ ~/Downloads/engrammer
-build-from-editor.sh
-  decorations_to_rgb.py ─▶ config/glove80.{keymap,conf}
-                        ─▶ $XDG_DATA_HOME/glove80/layers.json   (planned)
-  build-podman.sh ─▶ themiserymaker/zmk ─▶ glove80.uf2 ─▶ both halves
+Layout Editor (web) ── export .json + .keymap
+  └▶ build-from-editor.sh ── decorations_to_rgb.py ─▶ config/  (committed)
+       └▶ nix build  |  build-podman.sh ─▶ glove80.uf2 ─▶ both halves
 Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
-  ▼ BlueZ
-quickshell KeyboardIndicator ◀── glove80-layers (~/.local/bin, planned)
+  └▶ host: see Interface
 ```
 
-| Part                           | Where                                                                                  | Needs                        |
-| ------------------------------ | -------------------------------------------------------------------------------------- | ---------------------------- |
-| Firmware                       | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80` (`layer-report`) | —                            |
-| Build                          | `build-from-editor.sh`, `build-podman.sh`, `scripts/`                                  | podman, python, git, network |
-| Settings the editor cannot set | `config/base.conf`                                                                     | —                            |
-| Layout                         | `editor/` (export), `config/` (generated)                                              | —                            |
-| Flash                          | bootloader drive, `--flash`                                                            | udiskie (optional)           |
-| Layer names                    | `$XDG_DATA_HOME/glove80/layers.json`                                                   | —                            |
-| Layer reader                   | `glove80-layers`                                                                       | bluez, python-gobject        |
-| Bar                            | quickshell `KeyboardIndicator`                                                         | quickshell                   |
+| Part                           | Where                                                                                  | Needs                            |
+| ------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------- |
+| Firmware source                | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80` (`layer-report`) | —                                |
+| Build (Nix)                    | `flake.nix` → `packages.firmware`                                                      | nix with flakes                  |
+| Build (no Nix)                 | `build-podman.sh`                                                                      | podman, git, network             |
+| Layout                         | `editor/` (export), `config/` (generated)                                              | python (to regenerate `config/`) |
+| Settings the editor cannot set | `config/base.conf`                                                                     | —                                |
+| Flash                          | each half's bootloader drive, `--flash`                                                | udisks / any automounter         |
 
 ```
-./build-from-editor.sh            # newest export → glove80.uf2
+nix build .#firmware              # committed config/ → result/glove80.uf2
+./build-from-editor.sh            # newest export → config/ → glove80.uf2
 ./build-from-editor.sh --flash    # …and copy to each half in bootloader mode
 ```
+
+## Interface
+
+What a desktop implements to use the keyboard; nothing here depends on one.
+
+- **Keyboard layout:** the firmware lays out the alphas — give the Glove80
+  input devices plain `us`.
+- **Battery:** two Battery Level characteristics (`0x2A19`) under the
+  device: first left, second right.
+- **Active layer** (`layer-report`): service `14c6db26-7c18-4f58-9f87-12d859a761bd`,
+  characteristic `e7112718-45d4-41ab-9e89-d4ae696da89e`, read + notify,
+  encrypted. Value, little-endian: `u8 version (1)`, `u8 highest layer`,
+  `u32 active-layer bitmask`. Notifications last only as long as the
+  subscribing D-Bus client.
+- **Layer names and colours:** `editor/layout.json` (`layer_names`, key
+  `decoration.background`).
 
 ---
 

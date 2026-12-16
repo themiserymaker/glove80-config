@@ -1,0 +1,28 @@
+{
+  "nodes": {
+    "root": {
+      "inputs": {
+        "zmk": "zmk"
+      }
+    },
+    "zmk": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792137940,
+        "narHash": "sha256-lxl6Ifi3zuFIR5Qel1ZGe1fuj9Lt+Nd3AkrBAYYUQ70=",
+        "owner": "themiserymaker",
+        "repo": "zmk",
+        "rev": "22d6941d055bf05f006c9d4d7088e9564d31ba3a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "themiserymaker",
+        "ref": "glove80",
+        "repo": "zmk",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
