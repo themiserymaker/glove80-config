@@ -3,7 +3,7 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "3ad16a4c-3092-41d3-8925-511b92ad09b6",
+  "uuid": "35a2cf59-2d9a-4292-a7e6-831bf334c898",
   "parent_uuid": "",
   "unlisted": false,
   "date": 1797377171,
@@ -892,7 +892,12 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&none",
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
       },
       {
         "value": "&none"
@@ -1323,7 +1328,9 @@
       {
         "value": "&trans",
         "decoration": {
-          "background": "#8ad3a2"
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
         }
       },
       {
@@ -7022,7 +7029,17 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&tog LAYER_Cursor"
+          }
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
       },
       {
         "value": "&none"
@@ -7198,17 +7215,7 @@
         }
       },
       {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&tog LAYER_Cursor"
-          }
-        ],
-        "decoration": {
-          "icon": "io-finger-print",
-          "color": "#ffffff",
-          "background": "#000000ff"
-        }
+        "value": "&none"
       },
       {
         "value": "&none"
@@ -7951,6 +7958,9 @@
         "value": "&none"
       },
       {
+        "value": "&none"
+      },
+      {
         "value": "Custom",
         "params": [
           {
@@ -7962,9 +7972,6 @@
           "color": "#ffffff",
           "background": "#000000ff"
         }
-      },
-      {
-        "value": "&none"
       },
       {
         "value": "&kp",
@@ -8423,7 +8430,17 @@
         "value": "&none"
       },
       {
-        "value": "&trans"
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&tog LAYER_Digits"
+          }
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
       },
       {
         "value": "&none"
@@ -8432,7 +8449,17 @@
         "value": "&none"
       },
       {
-        "value": "&trans"
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&tog LAYER_Digits"
+          }
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
       },
       {
         "value": "&none"
@@ -9145,7 +9172,17 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N5"
+              }
+            ]
+          }
+        ]
       },
       {
         "value": "&kp",
@@ -9248,7 +9285,17 @@
         ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N5"
+              }
+            ]
+          }
+        ]
       },
       {
         "value": "&kp",
@@ -9785,17 +9832,17 @@
         ]
       },
       {
-        "value": "&kp",
+        "value": "Custom",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N5"
-              }
-            ]
+            "value": "&tog LAYER_Symbol"
           }
-        ]
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
       },
       {
         "value": "&kp",
@@ -9850,17 +9897,17 @@
         ]
       },
       {
-        "value": "&kp",
+        "value": "Custom",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N5"
-              }
-            ]
+            "value": "&tog LAYER_Symbol"
           }
-        ]
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
       },
       {
         "value": "&kp",
@@ -10901,17 +10948,7 @@
         "value": "&none"
       },
       {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&tog LAYER_World"
-          }
-        ],
-        "decoration": {
-          "icon": "io-finger-print",
-          "color": "#ffffff",
-          "background": "#000000ff"
-        }
+        "value": "&none"
       },
       {
         "value": "&none"

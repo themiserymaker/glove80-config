@@ -113,6 +113,50 @@ def regenerate_base_table(d, layers, base):
                 layers[helper][i] = custom(f"&{tap_behavior} KEY_{name}", **tap_deco)
 
 
+FINGERPRINT = {"icon": "io-finger-print", "color": "#ffffff", "background": "#000000ff"}
+
+
+def is_fingerprint(key):
+    return key.get("decoration", {}).get("icon") == "io-finger-print"
+
+
+def mark_holds(layers, names, base):
+    """Fingerprint each layer where the keys that reach it are, and nowhere else.
+
+    A held layer gets `&tog` (tap while holding locks it) on its hold keys, as
+    Engrammer does; a toggled layer keeps its binding and only gets the mark.
+    """
+    holds, toggles = {}, {}
+    for i, k in enumerate(layers[base]):
+        lay = tap_and_layer(k)[1]
+        if lay:
+            holds.setdefault(lay.removeprefix("LAYER_"), []).append(i)
+    for n in names:
+        for i, k in enumerate(layers[n]):
+            target = None
+            if k["value"] == "&tog" and isinstance(k["params"][0]["value"], int):
+                target = names[k["params"][0]["value"]]
+            elif k["value"] == "Custom":
+                m = re.fullmatch(r"&tog LAYER_(\w+)", k["params"][0]["value"].strip())
+                target = m and m.group(1)
+            if target and target != n and target not in holds:
+                toggles.setdefault(target, []).append(i)
+    # Layers reached some other way (home row helpers, Magic) keep their marks.
+    unreached = {n: [] for n in names if n != base and n not in holds and n not in toggles
+                 and n != "Magic" and not re.fullmatch(r"(Left|Right)(Pinky|Ringy|Middy|Index)", n)}
+    for n, positions in {**holds, **toggles, **unreached}.items():
+        layer = layers[n]
+        for i, k in enumerate(layer):
+            stale = is_fingerprint(k) or (k["value"] == "Custom" and k["params"][0]["value"] == f"&tog LAYER_{n}")
+            if stale and i not in positions:
+                layer[i] = copy.deepcopy(NONE)
+        for i in positions:
+            if n in holds:
+                layer[i] = custom(f"&tog LAYER_{n}", **FINGERPRINT)
+            else:
+                layer[i] = {**layer[i], "decoration": dict(FINGERPRINT)}
+
+
 def main(src, dst):
     d = json.load(open(src))
     names = d["layer_names"]
@@ -167,6 +211,10 @@ def main(src, dst):
     sym = layers["Symbol"]
     for pos in LEFT:
         sym[mirror(pos)] = copy.deepcopy(sym[pos])
+    # % sat on the left Space key, which now holds Symbol: move it to the free pinky corners.
+    percent = {"value": "&kp", "params": [{"value": "LS", "params": [{"value": "N5"}]}]}
+    sym[10] = copy.deepcopy(percent)
+    sym[21] = copy.deepcopy(percent)
 
     # Magic: base layer selectors, no Factory/Typing toggles.
     mg = layers["Magic"]
@@ -175,6 +223,7 @@ def main(src, dst):
     mg[12] = copy.deepcopy(NONE)
 
     regenerate_base_table(d, layers, "Dvorak")
+    mark_holds(layers, keep, "Dvorak")
 
     d["layer_names"] = keep
     d["layers"] = [layers[n] for n in keep]
