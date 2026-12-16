@@ -47,6 +47,11 @@
         }
       );
 
+      # Host side: the layout the firmware expects. The module sets it for niri.
+      lib.xkb = import ./nix/xkb.nix;
+      homeManagerModules.default = ./nix/module.nix;
+      nixosModules.default = ./nix/module.nix;
+
       # Tools for regenerating config/ from an editor export.
       devShells = forAllSystems (
         system:

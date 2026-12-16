@@ -11,7 +11,7 @@ import sys
 import uuid
 
 REMOVE = ["Enthium", "Typing", "Gaming", "Mouse", "Mouse_slow", "Mouse_fast",
-          "Mouse_warp", "Emoji", "Factory", "Lower"]
+          "Mouse_warp", "Emoji", "Factory", "Lower", "World"]
 LAYER_REF = {"&to", "&tog", "&mo", "&sl"}
 
 # Left key -> mirrored right key (same finger), per Glove80 row.
@@ -162,6 +162,7 @@ def main(src, dst):
     old_index = {n: i for i, n in enumerate(names)}
     keep = [n for n in names if n not in REMOVE]
     keep.insert(keep.index("Number") + 1, "Digits")
+    keep.insert(keep.index("Digits") + 1, "Umlaut")
     remap = {old_index[n]: i for i, n in enumerate(keep) if n in old_index}
 
     def fix_refs(key):
@@ -177,7 +178,7 @@ def main(src, dst):
 
     # Dvorak: number row gone, pinky column freed, new thumbs.
     dv = layers["Dvorak"]
-    for i in [*range(11, 21), 33, 34, 45, 46, 63, 54, 72]:
+    for i in [*range(11, 21), 33, 34, 45, 46, 63, 54]:
         dv[i] = copy.deepcopy(NONE)
     dv[68] = kp("EQUAL")
     dv[75] = kp("SLASH")
@@ -191,6 +192,8 @@ def main(src, dst):
                     description="Hold for Digits layer. Tap for Tab.")
     dv[73] = custom("&thumb LAYER_Digits BACKSPACE", label="Bksp", icon="tb-numbers", background=THUMB,
                     description="Hold for Digits layer. Tap for Backspace.")
+    dv[72] = custom("&mo LAYER_Umlaut", label="Umlaut", icon="tb-language", background=THUMB,
+                    description="Hold for Umlaut layer: ä ö ü ß on a o u s.")
     dv[71] = custom("&mo LAYER_Number", label="Numpad", icon="tb-numbers", background=THUMB,
                     description="Hold for Number layer (numpad).")
 
@@ -205,6 +208,17 @@ def main(src, dst):
     for pos in (70, 73):
         num[pos] = copy.deepcopy(TRANS)
     layers["Digits"] = num
+
+    # Umlaut: AltGr letters of the host's `us altgr-intl` on the Dvorak a o u s keys;
+    # right home row mods (index = Shift) for capitals.
+    uml = [copy.deepcopy(NONE) for _ in range(80)]
+    letter = "#ffd54f"
+    for pos, (code, glyph) in {35: ("Q", "ä"), 36: ("P", "ö"), 38: ("Y", "ü"), 44: ("S", "ß")}.items():
+        uml[pos] = {"value": "&kp", "params": [{"value": "RA", "params": [{"value": code}]}],
+                    "decoration": {"label": glyph, "background": letter}}
+    for pos in (41, 42, 43):
+        uml[pos] = copy.deepcopy(num[pos])
+    layers["Umlaut"] = uml
 
 
     # Magic: base layer selectors, no Factory/Typing toggles.

@@ -22,6 +22,7 @@ Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
 | Layout                         | `editor/` (export), `config/` (generated)                                              | python (to regenerate `config/`) |
 | Settings the editor cannot set | `config/base.conf`                                                                     | —                                |
 | Flash                          | each half's bootloader drive, `--flash`                                                | udisks / any automounter         |
+| Host layout                    | `nix/xkb.nix`; `homeManagerModules.default` sets it for niri                           | niri-flake (optional)            |
 
 ```
 nix build .#firmware              # committed config/ → result/glove80.uf2
@@ -29,12 +30,29 @@ nix build .#firmware              # committed config/ → result/glove80.uf2
 ./build-from-editor.sh --flash    # …and copy to each half in bootloader mode
 ```
 
+### Nix
+
+```nix
+# flake inputs
+glove80.url = "github:themiserymaker/glove80-config";
+
+# Home Manager (or NixOS) imports
+imports = [ inputs.glove80.homeManagerModules.default ];
+```
+
+The module sets niri's layout to `us` / `altgr-intl` when niri-flake's
+`programs.niri.settings` exists (as defaults; `glove80.niri.enable = false`
+turns it off). Other desktops read `inputs.glove80.lib.xkb`.
+
 ## Interface
 
 What a desktop implements to use the keyboard; nothing here depends on one.
 
-- **Keyboard layout:** the firmware lays out the alphas — give the Glove80
-  input devices plain `us`.
+- **Keyboard layout:** `us`, variant `altgr-intl` (`nix/xkb.nix`). The
+  firmware lays out the alphas and sends US keycodes; its Umlaut layer sends
+  AltGr+q/p/y/s for ä/ö/ü/ß. Set it per device where the desktop can
+  (Hyprland `device { name = glove80-keyboard … }`, also the wired
+  `moergo-glove80-left-keyboard`); niri can only set it for every keyboard.
 - **Battery:** two Battery Level characteristics (`0x2A19`) under the
   device: first left, second right.
 - **Active layer** (`layer-report`): service `14c6db26-7c18-4f58-9f87-12d859a761bd`,
