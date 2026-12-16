@@ -118,7 +118,8 @@ def main(src, dst):
     names = d["layer_names"]
     old_index = {n: i for i, n in enumerate(names)}
     keep = [n for n in names if n not in REMOVE]
-    remap = {old_index[n]: i for i, n in enumerate(keep)}
+    keep.insert(keep.index("Number") + 1, "Digits")
+    remap = {old_index[n]: i for i, n in enumerate(keep) if n in old_index}
 
     def fix_refs(key):
         if key["value"] in LAYER_REF:
@@ -129,11 +130,11 @@ def main(src, dst):
                 p["value"] = remap[p["value"]]
         return key
 
-    layers = {n: [fix_refs(k) for k in d["layers"][old_index[n]]] for n in keep}
+    layers = {n: [fix_refs(k) for k in d["layers"][old_index[n]]] for n in keep if n in old_index}
 
     # Dvorak: number row gone, pinky column freed, new thumbs.
     dv = layers["Dvorak"]
-    for i in [*range(11, 21), 33, 34, 45, 46, 63, 54, 71, 72]:
+    for i in [*range(11, 21), 33, 34, 45, 46, 63, 54, 72]:
         dv[i] = copy.deepcopy(NONE)
     dv[68] = kp("EQUAL")
     dv[75] = kp("SLASH")
@@ -143,12 +144,14 @@ def main(src, dst):
                     description="Toggle the Dofus layer.")
     dv[56] = kp("MINUS")
     dv[69] = copy.deepcopy(dv[74])  # Space / Symbol on both thumbs
-    dv[70] = custom("&thumb LAYER_Number TAB", label="Tab", icon="tb-numbers", background=THUMB,
-                    description="Hold for Number layer. Tap for Tab.")
-    dv[73] = custom("&thumb LAYER_Number BACKSPACE", label="Bksp", icon="tb-numbers", background=THUMB,
-                    description="Hold for Number layer. Tap for Backspace.")
+    dv[70] = custom("&thumb LAYER_Digits TAB", label="Tab", icon="tb-numbers", background=THUMB,
+                    description="Hold for Digits layer. Tap for Tab.")
+    dv[73] = custom("&thumb LAYER_Digits BACKSPACE", label="Bksp", icon="tb-numbers", background=THUMB,
+                    description="Hold for Digits layer. Tap for Backspace.")
+    dv[71] = custom("&mo LAYER_Number", label="Numpad", icon="tb-numbers", background=THUMB,
+                    description="Hold for Number layer (numpad).")
 
-    # Number: digits one row below the old number row, home row mods.
+    # Digits: the number row one row lower, home row mods; Number keeps the numpad.
     num = [copy.deepcopy(NONE) for _ in range(80)]
     digit = "#00d7e0"
     for pos, n in zip([23, 24, 25, 26, 27, 28, 29, 30, 31, 32], "1234567890"):
@@ -158,7 +161,7 @@ def main(src, dst):
         num[mirror(pos)] = custom(f"&kp RIGHT_{finger}_MOD", **{**layers["Cursor"][pos]["decoration"], "icon": "fa-align-right"})
     for pos in (70, 73):
         num[pos] = copy.deepcopy(TRANS)
-    layers["Number"] = num
+    layers["Digits"] = num
 
     # Symbol: left half mirrored onto the right half; both Space keys hold it.
     sym = layers["Symbol"]
