@@ -1,3 +1,40 @@
+# glove80-config
+
+Glove80 running Glorious Engrammer, with per-key RGB taken from the Layout
+Editor's key decorations, the right half's battery, and the active layer
+reported to the host.
+
+## Manifest
+
+```
+Layout Editor (web) ── export .json + .keymap ──▶ ~/Downloads/engrammer
+build-from-editor.sh
+  decorations_to_rgb.py ─▶ config/glove80.{keymap,conf}
+                        ─▶ $XDG_DATA_HOME/glove80/layers.json   (planned)
+  build-podman.sh ─▶ themiserymaker/zmk ─▶ glove80.uf2 ─▶ both halves
+Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
+  ▼ BlueZ
+quickshell KeyboardIndicator ◀── glove80-layers (~/.local/bin, planned)
+```
+
+| Part                           | Where                                                                                  | Needs                        |
+| ------------------------------ | -------------------------------------------------------------------------------------- | ---------------------------- |
+| Firmware                       | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80` (`layer-report`) | —                            |
+| Build                          | `build-from-editor.sh`, `build-podman.sh`, `scripts/`                                  | podman, python, git, network |
+| Settings the editor cannot set | `config/base.conf`                                                                     | —                            |
+| Layout                         | `editor/` (export), `config/` (generated)                                              | —                            |
+| Flash                          | bootloader drive, `--flash`                                                            | udiskie (optional)           |
+| Layer names                    | `$XDG_DATA_HOME/glove80/layers.json`                                                   | —                            |
+| Layer reader                   | `glove80-layers`                                                                       | bluez, python-gobject        |
+| Bar                            | quickshell `KeyboardIndicator`                                                         | quickshell                   |
+
+```
+./build-from-editor.sh            # newest export → glove80.uf2
+./build-from-editor.sh --flash    # …and copy to each half in bootloader mode
+```
+
+---
+
 # MoErgo Glove80 Custom Configuration for ZMK
 
 ![MoErgo Logo](moergo_logo.png)
@@ -11,22 +48,26 @@ These steps will get you using your keymap on your keyboard in the fastest time 
 If you are looking to dig deeper into ZMK and develop new functionality, it is recommended to follow the steps of installing ZMK as found on the official ZMK documentation site (linked below).
 
 ## Resources
+
 - The [official MoErgo Glove80 Support](https://moergo.com/glove80-support) web site. Glove80 documentation and other technical resources.
 - The [official MoErgo Discord Server](https://moergo.com/discord). Instant conversations with other Glove80 users.
 
 - The [official ZMK Documentation](https://zmk.dev/docs) web site. Find the answers to many of your questions about ZMK Firmware.
 - The [official ZMK Discord Server](https://discord.gg/8cfMkQksSB). Instant conversations with other ZMK developers and users. Great technical resource!
 
-- The [official Glove80 ZMK Distribution](https://github.com/moergo-sc/zmk). Repositiory for ZMK firmware customized for Glove80. 
- 
+- The [official Glove80 ZMK Distribution](https://github.com/moergo-sc/zmk). Repositiory for ZMK firmware customized for Glove80.
+
 ## Instructions
+
 1. Log into, or sign up for, your personal GitHub account.
 2. Create your own repository using this repository as a template ([instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)) and check it out on your local computer.
 3. Edit the keymap file(s) to suit your needs
 4. Commit and push your changes to your personal repo. Upon pushing it, GitHub Actions will start building a new version of your firmware with the updated keymap.
 
 ## Firmware Files
+
 To locate your firmware files and reflash your Glove80...
+
 1. log into GitHub and navigate to your personal config repository you just uploaded your keymap changes to.
 2. Click "Actions" in the main navigation, and in the left navigation click the "Build" link.
 3. Select the desired workflow run in the centre area of the page (based on date and time of the build you wish to use). You can also start a new build from this page by clicking the "Run workflow" button.
