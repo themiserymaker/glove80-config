@@ -8,11 +8,11 @@
     "zmk": {
       "flake": false,
       "locked": {
-        "lastModified": 1792137940,
-        "narHash": "sha256-lxl6Ifi3zuFIR5Qel1ZGe1fuj9Lt+Nd3AkrBAYYUQ70=",
+        "lastModified": 1797441279,
+        "narHash": "sha256-nqQoeQ8YW+ueGWrl9x+oOgSpmZ/sN+xM+QdJw7NNy4g=",
         "owner": "themiserymaker",
         "repo": "zmk",
-        "rev": "22d6941d055bf05f006c9d4d7088e9564d31ba3a",
+        "rev": "d6aee66d44042a5c80c6394df870894dc12b3dd1",
         "type": "github"
       },
       "original": {

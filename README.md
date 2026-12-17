@@ -19,7 +19,7 @@ Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
 
 | Part                           | Where                                                                                  | Needs                            |
 | ------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------- |
-| Firmware source                | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80` (`layer-report`) | —                                |
+| Firmware source                | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80`                  | —                                |
 | Build (Nix)                    | `flake.nix` → `packages.firmware`                                                      | nix with flakes                  |
 | Build (no Nix)                 | `build-podman.sh`                                                                      | podman, git, network             |
 | Layout                         | `editor/` (export), `config/` (generated)                                              | python (to regenerate `config/`) |
@@ -58,11 +58,12 @@ What a desktop implements to use the keyboard; nothing here depends on one.
   `moergo-glove80-left-keyboard`); niri can only set it for every keyboard.
 - **Battery:** two Battery Level characteristics (`0x2A19`) under the
   device: first left, second right.
-- **Active layer** (`layer-report`): service `14c6db26-7c18-4f58-9f87-12d859a761bd`,
-  characteristic `e7112718-45d4-41ab-9e89-d4ae696da89e`, read + notify,
-  encrypted. Value, little-endian: `u8 version (1)`, `u8 highest layer`,
-  `u32 active-layer bitmask`. Notifications last only as long as the
-  subscribing D-Bus client.
+- **Active layer** (left half, over BLE only): service
+  `14c6db26-7c18-4f58-9f87-12d859a761bd`, characteristic
+  `e7112718-45d4-41ab-9e89-d4ae696da89e`, read + notify, encrypted. Value,
+  little-endian: `u8 version (1)`, `u8 highest layer`, `u32 active-layer
+  bitmask`. The base layer is implied: only base active reads `0, 0`.
+  Notifications last only as long as the subscribing D-Bus client.
 - **Layer names and colours:** `editor/layout.json` (`layer_names`, key
   `decoration.background`).
 
