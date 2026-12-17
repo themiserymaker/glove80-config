@@ -3,8 +3,8 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "f35b9c1e-41cf-487c-a498-fab9dea49094",
-  "parent_uuid": "f35b9c1e-41cf-487c-a498-fab9dea49094",
+  "uuid": "",
+  "parent_uuid": "9acc0217-a002-4e17-bd62-2b4a5ff0fa3d",
   "unlisted": false,
   "date": 1797377171,
   "creator": "miserymaker",
@@ -422,17 +422,7 @@
         }
       },
       {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&tog LAYER_Dofus_base"
-          }
-        ],
-        "decoration": {
-          "label": "Dofus",
-          "background": "#d1c4e9ff",
-          "description": "Toggle the Dofus layer."
-        }
+        "value": "&caps_word"
       },
       {
         "value": "&kp",
@@ -893,12 +883,7 @@
         "value": "&none"
       },
       {
-        "value": "&none",
-        "decoration": {
-          "icon": "io-finger-print",
-          "color": "#ffffff",
-          "background": "#000000ff"
-        }
+        "value": "&none"
       },
       {
         "value": "&none"

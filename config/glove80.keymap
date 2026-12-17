@@ -226,7 +226,7 @@
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x000000
           &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x000000
+          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x000000
           &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x6A19FF
           &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
         >;
@@ -10491,7 +10491,7 @@ macros {
 
         layer_Dvorak {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &kp PG_UP  &key_repeat  &tog LAYER_Dofus_base  &kp PG_DN  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &magic LAYER_Magic 0  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Digits TAB  &mo LAYER_Number  &mo LAYER_Umlaut  &thumb LAYER_Digits BACKSPACE  &thumb LAYER_Symbol MINUS  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &magic LAYER_Magic 0
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &kp PG_UP  &key_repeat  &caps_word  &kp PG_DN  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &magic LAYER_Magic 0  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Digits TAB  &mo LAYER_Number  &mo LAYER_Umlaut  &thumb LAYER_Digits BACKSPACE  &thumb LAYER_Symbol MINUS  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &magic LAYER_Magic 0
             >;
         };
 
