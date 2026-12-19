@@ -17,20 +17,21 @@ Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
   └▶ host: see Interface
 ```
 
-| Part                           | Where                                                                                  | Needs                            |
-| ------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------- |
-| Firmware source                | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80`                  | —                                |
-| Build (Nix)                    | `flake.nix` → `packages.firmware`                                                      | nix with flakes                  |
-| Build (no Nix)                 | `build-podman.sh`                                                                      | podman, git, network             |
-| Layout                         | `editor/` (export), `config/` (generated)                                              | python (to regenerate `config/`) |
-| Settings the editor cannot set | `config/base.conf`                                                                     | —                                |
-| Flash                          | each half's bootloader drive, `--flash`                                                | udisks / any automounter         |
-| Host layout                    | `nix/xkb.nix`; `homeManagerModules.default` sets it for niri                           | niri-flake (optional)            |
+| Part                           | Where                                                                 | Needs                            |
+| ------------------------------ | --------------------------------------------------------------------- | -------------------------------- |
+| Firmware source                | [themiserymaker/zmk](https://github.com/themiserymaker/zmk) `glove80` | —                                |
+| Build (Nix)                    | `flake.nix` → `packages.firmware`                                     | nix with flakes                  |
+| Build (no Nix)                 | `build-podman.sh`                                                     | podman, git, network             |
+| Layout                         | `editor/` (export), `config/` (generated)                             | python (to regenerate `config/`) |
+| Settings the editor cannot set | `config/base.conf`                                                    | —                                |
+| Flash                          | `flash.sh` (watches each half's bootloader drive)                     | udisks / any automounter         |
+| Host layout                    | `nix/xkb.nix`; `homeManagerModules.default` sets it for niri          | niri-flake (optional)            |
 
 ```
 nix build .#firmware              # committed config/ → result/glove80.uf2
 ./build-from-editor.sh            # newest export → config/ → glove80.uf2
 ./build-from-editor.sh --flash    # …and copy to each half in bootloader mode
+./flash.sh [file.uf2]             # flash only: Magic + outer home-row key per half
 ```
 
 ### Nix
@@ -62,7 +63,7 @@ What a desktop implements to use the keyboard; nothing here depends on one.
   `14c6db26-7c18-4f58-9f87-12d859a761bd`, characteristic
   `e7112718-45d4-41ab-9e89-d4ae696da89e`, read + notify, encrypted. Value,
   little-endian: `u8 version (1)`, `u8 highest layer`, `u32 active-layer
-  bitmask`. The base layer is implied: only base active reads `0, 0`.
+bitmask`. The base layer is implied: only base active reads `0, 0`.
   Notifications last only as long as the subscribing D-Bus client.
 - **Layer names and colours:** `editor/layout.json` (`layer_names`, key
   `decoration.background`).
