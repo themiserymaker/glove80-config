@@ -3,3 +3,7 @@
 result
 result-*
 __pycache__/
+
+# Layout Editor exports (in/Readme.md); editor/ keeps the committed copy.
+in/*
+!in/Readme.md

@@ -10,7 +10,7 @@ Layout, published in the Layout Editor:
 ## Manifest
 
 ```
-Layout Editor (web) ── export .json + .keymap
+Layout Editor (web) ── export .json ─▶ in/
   └▶ build-from-editor.sh ── decorations_to_rgb.py ─▶ config/  (committed)
        └▶ nix build  |  build-podman.sh ─▶ glove80.uf2 ─▶ both halves
 Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
@@ -36,23 +36,24 @@ Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
    anything. An export from an older copy overwrites the changes made here
    since then.
 2. **Edit and export.** Make the change in the editor, then export the
-   `.json` to `~/Downloads/engrammer/`. The editor's own `.uf2` is not
-   needed.
+   `.json` into `in/` (git-ignored; set it as the browser's download
+   folder, or move the file there). The editor's own `.uf2` is not needed.
 3. **Relink.** Engrammer keeps a second copy of the base layer: the
    `KEY_`/`LAY_` table in Custom Defined Behaviors and the home row helper
    layers. After moving base-layer keys, bring them back in line, and put
    the fingerprint on the keys that hold each layer:
 
    ```sh
-   python3 scripts/relink.py ~/Downloads/engrammer/"<title>.json"
+   python3 scripts/relink.py [export.json]
    ```
 
-   This rewrites the export in place. `scripts/check_layers.py <json>`
-   prints `ok` when nothing points at a missing layer.
+   This rewrites the newest export in `in/` (or the file given) in place.
+   `scripts/check_layers.py <json>` prints `ok` when nothing points at a
+   missing layer.
 
-4. **Build.** This takes the newest `.json` in `~/Downloads/engrammer` (or
-   the directory given). It copies the export to `editor/` and renders the
-   keymap, then turns the key decorations into per-key RGB in `config/` and
+4. **Build.** This takes the newest `.json` in `in/` (or the directory
+   given). It copies the export to `editor/` and renders the keymap, then
+   turns the key decorations into per-key RGB in `config/` and
    builds `glove80.uf2`:
 
    ```sh

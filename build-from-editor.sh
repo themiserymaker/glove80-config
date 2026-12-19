@@ -4,20 +4,20 @@
 #   ./build-from-editor.sh [export dir] [--exact] [--flash]
 #
 # Takes the newest .json (+ .keymap) the Glove80 Layout Editor exported
-# (default dir: ~/Downloads/engrammer), keeps a copy under editor/, turns the
+# (default dir: in/), keeps a copy under editor/, turns the
 # key decorations into per-key RGB (scripts/decorations_to_rgb.py), and builds
 # glove80.uf2 with the battery proxy + per-layer RGB firmware (build-podman.sh).
 # --flash then runs flash.sh: it waits for each half's bootloader drive.
 set -euo pipefail
 cd "$(dirname "$0")"
 
-dir="$HOME/Downloads/engrammer"
+dir=in
 exact=() flash=0
 for arg in "$@"; do
   case "$arg" in
     --exact) exact=(--exact) ;;
     --flash) flash=1 ;;
-    *) dir="$arg" ;;
+    *) dir=$(cd "$OLDPWD" && realpath -m -- "$arg") ;; # relative to the caller
   esac
 done
 
