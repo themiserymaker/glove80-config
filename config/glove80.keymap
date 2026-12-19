@@ -74,12 +74,11 @@
 #define LAYER_RightPinky 10
 #define LAYER_Cursor 11
 #define LAYER_Number 12
-#define LAYER_Digits 13
-#define LAYER_Umlaut 14
-#define LAYER_Function 15
-#define LAYER_Symbol 16
-#define LAYER_System 17
-#define LAYER_Magic 18
+#define LAYER_Umlaut 13
+#define LAYER_Function 14
+#define LAYER_Symbol 15
+#define LAYER_System 16
+#define LAYER_Magic 17
 
 /* To deal with the situation where there is no Lower layer, to keep &lower happy */
 #ifndef LAYER_Lower
@@ -221,266 +220,252 @@
 
       rgb_Dvorak {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x000000
-          &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x6A19FF
-          &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x202020
+          &ug 0x202020 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x6A19FF &ug 0xF619FF &ug 0x202020 &ug 0xFF7B19 &ug 0xF619FF &ug 0x6A19FF &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x6A19FF
+          &ug 0x6A19FF &ug 0x202020 &ug 0x19FFC0 &ug 0x6A19FF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Dvorak>;
       };
 
       rgb_Dofus_base {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x19FF65 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x19FF65 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x19FF65
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0xC219FF &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x19FF65 &ug 0x202020 &ug 0x202020 &ug 0x19FF65 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x19FF65 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Dofus_base>;
       };
 
       rgb_Dofus_combat {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0xC219FF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF
-          &ug 0x00FAFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFE400
-          &ug 0xFFE400 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0xC219FF &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x00FAFF &ug 0x00FAFF &ug 0x00FAFF
+          &ug 0x00FAFF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFE400
+          &ug 0xFFE400 &ug 0x000000 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Dofus_combat>;
       };
 
       rgb_LeftPinky {
         bindings = <
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0x000000 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
-          &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
-          &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans
+          &trans &trans &trans &trans &ug 0xFFFFFF &ug 0x000000 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
+          &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x6A19FF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans &trans
         >;
         layer-id = <LAYER_LeftPinky>;
       };
 
       rgb_LeftRingy {
         bindings = <
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFF1930 &ug 0x000000 &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
-          &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
-          &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans
+          &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFF1930 &ug 0x000000 &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
+          &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x6A19FF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans &trans
         >;
         layer-id = <LAYER_LeftRingy>;
       };
 
       rgb_LeftMiddy {
         bindings = <
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFF1930 &ug 0x1997FF &ug 0x000000 &ug 0xFFC619 &ug 0xFFFFFF
-          &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
-          &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans
+          &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFF1930 &ug 0x1997FF &ug 0x000000 &ug 0xFFC619 &ug 0xFFFFFF
+          &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x6A19FF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans &trans
         >;
         layer-id = <LAYER_LeftMiddy>;
       };
 
       rgb_LeftIndex {
         bindings = <
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0x000000 &ug 0xFFFFFF
-          &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
-          &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans
+          &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0x000000 &ug 0xFFFFFF
+          &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF
+          &ug 0x6A19FF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans &trans
         >;
         layer-id = <LAYER_LeftIndex>;
       };
 
       rgb_RightIndex {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0xFFFFFF &ug 0x000000 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
+          &ug 0xFFFFFF &ug 0x000000 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
         >;
         layer-id = <LAYER_RightIndex>;
       };
 
       rgb_RightMiddy {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFC619 &ug 0x000000 &ug 0x1997FF &ug 0xFF1930 &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
+          &ug 0xFFFFFF &ug 0xFFC619 &ug 0x000000 &ug 0x1997FF &ug 0xFF1930 &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
         >;
         layer-id = <LAYER_RightMiddy>;
       };
 
       rgb_RightRingy {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFC619 &ug 0x96FF19 &ug 0x000000 &ug 0xFF1930 &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
+          &ug 0xFFFFFF &ug 0xFFC619 &ug 0x96FF19 &ug 0x000000 &ug 0xFF1930 &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
         >;
         layer-id = <LAYER_RightRingy>;
       };
 
       rgb_RightPinky {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0x000000 &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
+          &ug 0xFFFFFF &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0x000000 &ug 0xFFFFFF &trans &trans &trans &trans
+          &trans &trans &trans &trans &trans &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans &trans &trans &trans &trans &trans &trans
+          &trans &trans &ug 0xFFFFFF &ug 0x6A19FF &ug 0x6A19FF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &trans
         >;
         layer-id = <LAYER_RightPinky>;
       };
 
       rgb_Cursor {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x202020
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
         >;
         layer-id = <LAYER_Cursor>;
       };
 
       rgb_Number {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x202020
+          &ug 0x000000 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Number>;
       };
 
-      rgb_Digits {
-        bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x00F5FF &ug 0x00F5FF &ug 0x00F5FF &ug 0x00F5FF &ug 0x00F5FF &ug 0x00F5FF &ug 0x00F5FF
-          &ug 0x00F5FF &ug 0x00F5FF &ug 0x00F5FF &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x000000
-          &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-        >;
-        layer-id = <LAYER_Digits>;
-      };
-
       rgb_Umlaut {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFC819 &ug 0xFFC819 &ug 0x000000 &ug 0xFFC819 &ug 0x000000
-          &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFFC819 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFC819 &ug 0xFFC819 &ug 0x202020 &ug 0xFFC819 &ug 0x202020
+          &ug 0x202020 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFFC819 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x000000 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Umlaut>;
       };
 
       rgb_Function {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
-          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF
+          &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x000000 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0xFFFFFF &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Function>;
       };
 
       rgb_Symbol {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x000000
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &trans &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x202020
         >;
         layer-id = <LAYER_Symbol>;
       };
 
       rgb_System {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x6A19FF &ug 0x6A19FF &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x6A19FF
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x6A19FF &ug 0x6A19FF &ug 0x6A19FF &ug 0x202020 &ug 0x202020 &ug 0x000000 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x6A19FF &ug 0x6A19FF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x6A19FF
         >;
         layer-id = <LAYER_System>;
       };
 
       rgb_Magic {
         bindings = <
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1919 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF1919 &ug 0xFF8119 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0xFF8119 &ug 0x19FF65 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000
-          &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x000000 &ug 0x19FF65
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1919 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1919 &ug 0xFF8119 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x19FF65 &ug 0x202020 &ug 0x202020 &ug 0x19FF65 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF8119 &ug 0x0B00FF &ug 0x00FAFF &ug 0x0081FF &ug 0x0036FF &ug 0x1E00FF &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
         layer-id = <LAYER_Magic>;
       };
@@ -966,16 +951,16 @@
   #define KEY_RH_C5R1 0
   #define KEY_RH_C6R1 0
   #define KEY_LH_C6R2 0
-  #define KEY_LH_C5R2 0
-  #define KEY_LH_C4R2 0
-  #define KEY_LH_C3R2 0
-  #define KEY_LH_C2R2 0
-  #define KEY_LH_C1R2 0
-  #define KEY_RH_C1R2 0
-  #define KEY_RH_C2R2 0
-  #define KEY_RH_C3R2 0
-  #define KEY_RH_C4R2 0
-  #define KEY_RH_C5R2 0
+  #define KEY_LH_C5R2 N1
+  #define KEY_LH_C4R2 N2
+  #define KEY_LH_C3R2 N3
+  #define KEY_LH_C2R2 N4
+  #define KEY_LH_C1R2 N5
+  #define KEY_RH_C1R2 N6
+  #define KEY_RH_C2R2 N7
+  #define KEY_RH_C3R2 N8
+  #define KEY_RH_C4R2 N9
+  #define KEY_RH_C5R2 N0
   #define KEY_RH_C6R2 0
   #define KEY_LH_C6R3 0
   #define KEY_LH_C5R3 SEMI
@@ -1009,10 +994,10 @@
   #define KEY_LH_C1R5 X
   #define KEY_LH_T1 ESC
   #define LAY_LH_T1 LAYER_Function
-  #define KEY_LH_T2 PG_UP
-  #define KEY_LH_T3 0
+  #define KEY_LH_T2 0
+  #define KEY_LH_T3 PG_DN
   #define KEY_RH_T3 0
-  #define KEY_RH_T2 PG_DN
+  #define KEY_RH_T2 0
   #define KEY_RH_T1 ENTER
   #define LAY_RH_T1 LAYER_System
   #define KEY_RH_C1R5 B
@@ -1029,13 +1014,11 @@
   #define KEY_LH_T4 SPACE
   #define LAY_LH_T4 LAYER_Cursor
   #define KEY_LH_T5 TAB
-  #define LAY_LH_T5 LAYER_Digits
-  #define KEY_LH_T6 0
-  #define LAY_LH_T6 LAYER_Number
+  #define LAY_LH_T5 LAYER_Number
+  #define KEY_LH_T6 PG_UP
   #define KEY_RH_T6 0
-  #define LAY_RH_T6 LAYER_Umlaut
   #define KEY_RH_T5 BACKSPACE
-  #define LAY_RH_T5 LAYER_Digits
+  #define LAY_RH_T5 LAYER_Umlaut
   #define KEY_RH_T4 MINUS
   #define LAY_RH_T4 LAYER_Symbol
   #define KEY_RH_C2R6 SLASH
@@ -10491,13 +10474,13 @@ macros {
 
         layer_Dvorak {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &kp PG_UP  &key_repeat  &caps_word  &kp PG_DN  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &magic LAYER_Magic 0  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Digits TAB  &mo LAYER_Number  &mo LAYER_Umlaut  &thumb LAYER_Digits BACKSPACE  &thumb LAYER_Symbol MINUS  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &magic LAYER_Magic 0
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &magic LAYER_Magic 0  &kp PG_DN  &caps_word  &magic LAYER_Magic 0  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &none  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Number TAB  &kp PG_UP  &key_repeat  &thumb LAYER_Umlaut BACKSPACE  &thumb LAYER_Symbol MINUS  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &none
             >;
         };
 
         layer_Dofus_base {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &none  &none  &none  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &magic LAYER_Magic 0  &none  &none  &none  &none  &none  &none  &tog LAYER_Dofus_combat  &none  &none  &none  &none  &none  &none  &none  &magic LAYER_Magic 0
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &none  &none  &none  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &magic LAYER_Magic 0  &none  &none  &magic LAYER_Magic 0  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Dofus_combat  &none  &none  &none  &none  &none  &none  &none  &none
             >;
         };
 
@@ -10509,49 +10492,49 @@ macros {
 
         layer_LeftPinky {
             bindings = <
-&left_pinky_tap KEY_LH_C6R1  &left_pinky_tap KEY_LH_C5R1  &left_pinky_tap KEY_LH_C4R1  &left_pinky_tap KEY_LH_C3R1  &left_pinky_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R2  &left_pinky_tap KEY_LH_C5R2  &left_pinky_tap KEY_LH_C4R2  &left_pinky_tap KEY_LH_C3R2  &left_pinky_tap KEY_LH_C2R2  &left_pinky_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R3  &left_pinky_tap KEY_LH_C5R3  &left_pinky_tap KEY_LH_C4R3  &left_pinky_tap KEY_LH_C3R3  &left_pinky_tap KEY_LH_C2R3  &left_pinky_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R4  &none  &LeftPinkyRingy  &LeftPinkyMiddy  &LeftPinkyIndex  &left_pinky_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_pinky_tap KEY_LH_C5R5  &left_pinky_tap KEY_LH_C4R5  &left_pinky_tap KEY_LH_C3R5  &left_pinky_tap KEY_LH_C2R5  &left_pinky_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_pinky_tap KEY_LH_T2  &left_pinky_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C5R6  &left_pinky_tap KEY_LH_C4R6  &left_pinky_tap KEY_LH_C3R6  &left_pinky_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_pinky_tap KEY_LH_C6R1  &left_pinky_tap KEY_LH_C5R1  &left_pinky_tap KEY_LH_C4R1  &left_pinky_tap KEY_LH_C3R1  &left_pinky_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R2  &left_pinky_tap KEY_LH_C5R2  &left_pinky_tap KEY_LH_C4R2  &left_pinky_tap KEY_LH_C3R2  &left_pinky_tap KEY_LH_C2R2  &left_pinky_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R3  &left_pinky_tap KEY_LH_C5R3  &left_pinky_tap KEY_LH_C4R3  &left_pinky_tap KEY_LH_C3R3  &left_pinky_tap KEY_LH_C2R3  &left_pinky_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R4  &none  &LeftPinkyRingy  &LeftPinkyMiddy  &LeftPinkyIndex  &left_pinky_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_pinky_tap KEY_LH_C5R5  &left_pinky_tap KEY_LH_C4R5  &left_pinky_tap KEY_LH_C3R5  &left_pinky_tap KEY_LH_C2R5  &left_pinky_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_pinky_tap KEY_LH_T2  &left_pinky_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C5R6  &left_pinky_tap KEY_LH_C4R6  &left_pinky_tap KEY_LH_C3R6  &left_pinky_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &left_pinky_tap KEY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_LeftRingy {
             bindings = <
-&left_ringy_tap KEY_LH_C6R1  &left_ringy_tap KEY_LH_C5R1  &left_ringy_tap KEY_LH_C4R1  &left_ringy_tap KEY_LH_C3R1  &left_ringy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R2  &left_ringy_tap KEY_LH_C5R2  &left_ringy_tap KEY_LH_C4R2  &left_ringy_tap KEY_LH_C3R2  &left_ringy_tap KEY_LH_C2R2  &left_ringy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R3  &left_ringy_tap KEY_LH_C5R3  &left_ringy_tap KEY_LH_C4R3  &left_ringy_tap KEY_LH_C3R3  &left_ringy_tap KEY_LH_C2R3  &left_ringy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R4  &LeftRingyPinky  &none  &LeftRingyMiddy  &LeftRingyIndex  &left_ringy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_ringy_tap KEY_LH_C5R5  &left_ringy_tap KEY_LH_C4R5  &left_ringy_tap KEY_LH_C3R5  &left_ringy_tap KEY_LH_C2R5  &left_ringy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_ringy_tap KEY_LH_T2  &left_ringy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C5R6  &left_ringy_tap KEY_LH_C4R6  &left_ringy_tap KEY_LH_C3R6  &left_ringy_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_ringy_tap KEY_LH_C6R1  &left_ringy_tap KEY_LH_C5R1  &left_ringy_tap KEY_LH_C4R1  &left_ringy_tap KEY_LH_C3R1  &left_ringy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R2  &left_ringy_tap KEY_LH_C5R2  &left_ringy_tap KEY_LH_C4R2  &left_ringy_tap KEY_LH_C3R2  &left_ringy_tap KEY_LH_C2R2  &left_ringy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R3  &left_ringy_tap KEY_LH_C5R3  &left_ringy_tap KEY_LH_C4R3  &left_ringy_tap KEY_LH_C3R3  &left_ringy_tap KEY_LH_C2R3  &left_ringy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C6R4  &LeftRingyPinky  &none  &LeftRingyMiddy  &LeftRingyIndex  &left_ringy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_ringy_tap KEY_LH_C5R5  &left_ringy_tap KEY_LH_C4R5  &left_ringy_tap KEY_LH_C3R5  &left_ringy_tap KEY_LH_C2R5  &left_ringy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_ringy_tap KEY_LH_T2  &left_ringy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_ringy_tap KEY_LH_C5R6  &left_ringy_tap KEY_LH_C4R6  &left_ringy_tap KEY_LH_C3R6  &left_ringy_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &left_ringy_tap KEY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_LeftMiddy {
             bindings = <
-&left_middy_tap KEY_LH_C6R1  &left_middy_tap KEY_LH_C5R1  &left_middy_tap KEY_LH_C4R1  &left_middy_tap KEY_LH_C3R1  &left_middy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R2  &left_middy_tap KEY_LH_C5R2  &left_middy_tap KEY_LH_C4R2  &left_middy_tap KEY_LH_C3R2  &left_middy_tap KEY_LH_C2R2  &left_middy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R3  &left_middy_tap KEY_LH_C5R3  &left_middy_tap KEY_LH_C4R3  &left_middy_tap KEY_LH_C3R3  &left_middy_tap KEY_LH_C2R3  &left_middy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R4  &LeftMiddyPinky  &LeftMiddyRingy  &none  &LeftMiddyIndex  &left_middy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_middy_tap KEY_LH_C5R5  &left_middy_tap KEY_LH_C4R5  &left_middy_tap KEY_LH_C3R5  &left_middy_tap KEY_LH_C2R5  &left_middy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_middy_tap KEY_LH_T2  &left_middy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C5R6  &left_middy_tap KEY_LH_C4R6  &left_middy_tap KEY_LH_C3R6  &left_middy_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_middy_tap KEY_LH_C6R1  &left_middy_tap KEY_LH_C5R1  &left_middy_tap KEY_LH_C4R1  &left_middy_tap KEY_LH_C3R1  &left_middy_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R2  &left_middy_tap KEY_LH_C5R2  &left_middy_tap KEY_LH_C4R2  &left_middy_tap KEY_LH_C3R2  &left_middy_tap KEY_LH_C2R2  &left_middy_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R3  &left_middy_tap KEY_LH_C5R3  &left_middy_tap KEY_LH_C4R3  &left_middy_tap KEY_LH_C3R3  &left_middy_tap KEY_LH_C2R3  &left_middy_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C6R4  &LeftMiddyPinky  &LeftMiddyRingy  &none  &LeftMiddyIndex  &left_middy_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_middy_tap KEY_LH_C5R5  &left_middy_tap KEY_LH_C4R5  &left_middy_tap KEY_LH_C3R5  &left_middy_tap KEY_LH_C2R5  &left_middy_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_middy_tap KEY_LH_T2  &left_middy_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_middy_tap KEY_LH_C5R6  &left_middy_tap KEY_LH_C4R6  &left_middy_tap KEY_LH_C3R6  &left_middy_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &left_middy_tap KEY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_LeftIndex {
             bindings = <
-&left_index_tap KEY_LH_C6R1  &left_index_tap KEY_LH_C5R1  &left_index_tap KEY_LH_C4R1  &left_index_tap KEY_LH_C3R1  &left_index_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R2  &left_index_tap KEY_LH_C5R2  &left_index_tap KEY_LH_C4R2  &left_index_tap KEY_LH_C3R2  &left_index_tap KEY_LH_C2R2  &left_index_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R3  &left_index_tap KEY_LH_C5R3  &left_index_tap KEY_LH_C4R3  &left_index_tap KEY_LH_C3R3  &left_index_tap KEY_LH_C2R3  &left_index_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R4  &LeftIndexPinky  &LeftIndexRingy  &LeftIndexMiddy  &none  &left_index_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_index_tap KEY_LH_C5R5  &left_index_tap KEY_LH_C4R5  &left_index_tap KEY_LH_C3R5  &left_index_tap KEY_LH_C2R5  &left_index_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_index_tap KEY_LH_T2  &left_index_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C5R6  &left_index_tap KEY_LH_C4R6  &left_index_tap KEY_LH_C3R6  &left_index_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&left_index_tap KEY_LH_C6R1  &left_index_tap KEY_LH_C5R1  &left_index_tap KEY_LH_C4R1  &left_index_tap KEY_LH_C3R1  &left_index_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R2  &left_index_tap KEY_LH_C5R2  &left_index_tap KEY_LH_C4R2  &left_index_tap KEY_LH_C3R2  &left_index_tap KEY_LH_C2R2  &left_index_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R3  &left_index_tap KEY_LH_C5R3  &left_index_tap KEY_LH_C4R3  &left_index_tap KEY_LH_C3R3  &left_index_tap KEY_LH_C2R3  &left_index_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C6R4  &LeftIndexPinky  &LeftIndexRingy  &LeftIndexMiddy  &none  &left_index_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_index_tap KEY_LH_C5R5  &left_index_tap KEY_LH_C4R5  &left_index_tap KEY_LH_C3R5  &left_index_tap KEY_LH_C2R5  &left_index_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_index_tap KEY_LH_T2  &left_index_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_index_tap KEY_LH_C5R6  &left_index_tap KEY_LH_C4R6  &left_index_tap KEY_LH_C3R6  &left_index_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &left_index_tap KEY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         layer_RightIndex {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_C2R1  &right_index_tap KEY_RH_C3R1  &right_index_tap KEY_RH_C4R1  &right_index_tap KEY_RH_C5R1  &right_index_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_C1R2  &right_index_tap KEY_RH_C2R2  &right_index_tap KEY_RH_C3R2  &right_index_tap KEY_RH_C4R2  &right_index_tap KEY_RH_C5R2  &right_index_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_C1R3  &right_index_tap KEY_RH_C2R3  &right_index_tap KEY_RH_C3R3  &right_index_tap KEY_RH_C4R3  &right_index_tap KEY_RH_C5R3  &right_index_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_index_tap KEY_RH_C1R4  &none  &RightIndexMiddy  &RightIndexRingy  &RightIndexPinky  &right_index_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_T3  &right_index_tap KEY_RH_T2  &mo LAY_RH_T1  &right_index_tap KEY_RH_C1R5  &right_index_tap KEY_RH_C2R5  &right_index_tap KEY_RH_C3R5  &right_index_tap KEY_RH_C4R5  &right_index_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo LAY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_index_tap KEY_RH_C2R6  &right_index_tap KEY_RH_C3R6  &right_index_tap KEY_RH_C4R6  &right_index_tap KEY_RH_C5R6  &trans
+&trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_C2R1  &right_index_tap KEY_RH_C3R1  &right_index_tap KEY_RH_C4R1  &right_index_tap KEY_RH_C5R1  &right_index_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_C1R2  &right_index_tap KEY_RH_C2R2  &right_index_tap KEY_RH_C3R2  &right_index_tap KEY_RH_C4R2  &right_index_tap KEY_RH_C5R2  &right_index_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_C1R3  &right_index_tap KEY_RH_C2R3  &right_index_tap KEY_RH_C3R3  &right_index_tap KEY_RH_C4R3  &right_index_tap KEY_RH_C5R3  &right_index_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_index_tap KEY_RH_C1R4  &none  &RightIndexMiddy  &RightIndexRingy  &RightIndexPinky  &right_index_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_T3  &right_index_tap KEY_RH_T2  &mo LAY_RH_T1  &right_index_tap KEY_RH_C1R5  &right_index_tap KEY_RH_C2R5  &right_index_tap KEY_RH_C3R5  &right_index_tap KEY_RH_C4R5  &right_index_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_index_tap KEY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_index_tap KEY_RH_C2R6  &right_index_tap KEY_RH_C3R6  &right_index_tap KEY_RH_C4R6  &right_index_tap KEY_RH_C5R6  &trans
             >;
         };
 
         layer_RightMiddy {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_C2R1  &right_middy_tap KEY_RH_C3R1  &right_middy_tap KEY_RH_C4R1  &right_middy_tap KEY_RH_C5R1  &right_middy_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_C1R2  &right_middy_tap KEY_RH_C2R2  &right_middy_tap KEY_RH_C3R2  &right_middy_tap KEY_RH_C4R2  &right_middy_tap KEY_RH_C5R2  &right_middy_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_C1R3  &right_middy_tap KEY_RH_C2R3  &right_middy_tap KEY_RH_C3R3  &right_middy_tap KEY_RH_C4R3  &right_middy_tap KEY_RH_C5R3  &right_middy_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_middy_tap KEY_RH_C1R4  &RightMiddyIndex  &none  &RightMiddyRingy  &RightMiddyPinky  &right_middy_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_T3  &right_middy_tap KEY_RH_T2  &mo LAY_RH_T1  &right_middy_tap KEY_RH_C1R5  &right_middy_tap KEY_RH_C2R5  &right_middy_tap KEY_RH_C3R5  &right_middy_tap KEY_RH_C4R5  &right_middy_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo LAY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_middy_tap KEY_RH_C2R6  &right_middy_tap KEY_RH_C3R6  &right_middy_tap KEY_RH_C4R6  &right_middy_tap KEY_RH_C5R6  &trans
+&trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_C2R1  &right_middy_tap KEY_RH_C3R1  &right_middy_tap KEY_RH_C4R1  &right_middy_tap KEY_RH_C5R1  &right_middy_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_C1R2  &right_middy_tap KEY_RH_C2R2  &right_middy_tap KEY_RH_C3R2  &right_middy_tap KEY_RH_C4R2  &right_middy_tap KEY_RH_C5R2  &right_middy_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_C1R3  &right_middy_tap KEY_RH_C2R3  &right_middy_tap KEY_RH_C3R3  &right_middy_tap KEY_RH_C4R3  &right_middy_tap KEY_RH_C5R3  &right_middy_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_middy_tap KEY_RH_C1R4  &RightMiddyIndex  &none  &RightMiddyRingy  &RightMiddyPinky  &right_middy_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_T3  &right_middy_tap KEY_RH_T2  &mo LAY_RH_T1  &right_middy_tap KEY_RH_C1R5  &right_middy_tap KEY_RH_C2R5  &right_middy_tap KEY_RH_C3R5  &right_middy_tap KEY_RH_C4R5  &right_middy_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_middy_tap KEY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_middy_tap KEY_RH_C2R6  &right_middy_tap KEY_RH_C3R6  &right_middy_tap KEY_RH_C4R6  &right_middy_tap KEY_RH_C5R6  &trans
             >;
         };
 
         layer_RightRingy {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_C2R1  &right_ringy_tap KEY_RH_C3R1  &right_ringy_tap KEY_RH_C4R1  &right_ringy_tap KEY_RH_C5R1  &right_ringy_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_C1R2  &right_ringy_tap KEY_RH_C2R2  &right_ringy_tap KEY_RH_C3R2  &right_ringy_tap KEY_RH_C4R2  &right_ringy_tap KEY_RH_C5R2  &right_ringy_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_C1R3  &right_ringy_tap KEY_RH_C2R3  &right_ringy_tap KEY_RH_C3R3  &right_ringy_tap KEY_RH_C4R3  &right_ringy_tap KEY_RH_C5R3  &right_ringy_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_ringy_tap KEY_RH_C1R4  &RightRingyIndex  &RightRingyMiddy  &none  &RightRingyPinky  &right_ringy_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_T3  &right_ringy_tap KEY_RH_T2  &mo LAY_RH_T1  &right_ringy_tap KEY_RH_C1R5  &right_ringy_tap KEY_RH_C2R5  &right_ringy_tap KEY_RH_C3R5  &right_ringy_tap KEY_RH_C4R5  &right_ringy_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo LAY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_ringy_tap KEY_RH_C2R6  &right_ringy_tap KEY_RH_C3R6  &right_ringy_tap KEY_RH_C4R6  &right_ringy_tap KEY_RH_C5R6  &trans
+&trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_C2R1  &right_ringy_tap KEY_RH_C3R1  &right_ringy_tap KEY_RH_C4R1  &right_ringy_tap KEY_RH_C5R1  &right_ringy_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_C1R2  &right_ringy_tap KEY_RH_C2R2  &right_ringy_tap KEY_RH_C3R2  &right_ringy_tap KEY_RH_C4R2  &right_ringy_tap KEY_RH_C5R2  &right_ringy_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_C1R3  &right_ringy_tap KEY_RH_C2R3  &right_ringy_tap KEY_RH_C3R3  &right_ringy_tap KEY_RH_C4R3  &right_ringy_tap KEY_RH_C5R3  &right_ringy_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_ringy_tap KEY_RH_C1R4  &RightRingyIndex  &RightRingyMiddy  &none  &RightRingyPinky  &right_ringy_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_T3  &right_ringy_tap KEY_RH_T2  &mo LAY_RH_T1  &right_ringy_tap KEY_RH_C1R5  &right_ringy_tap KEY_RH_C2R5  &right_ringy_tap KEY_RH_C3R5  &right_ringy_tap KEY_RH_C4R5  &right_ringy_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_ringy_tap KEY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_ringy_tap KEY_RH_C2R6  &right_ringy_tap KEY_RH_C3R6  &right_ringy_tap KEY_RH_C4R6  &right_ringy_tap KEY_RH_C5R6  &trans
             >;
         };
 
         layer_RightPinky {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C2R1  &right_pinky_tap KEY_RH_C3R1  &right_pinky_tap KEY_RH_C4R1  &right_pinky_tap KEY_RH_C5R1  &right_pinky_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C1R2  &right_pinky_tap KEY_RH_C2R2  &right_pinky_tap KEY_RH_C3R2  &right_pinky_tap KEY_RH_C4R2  &right_pinky_tap KEY_RH_C5R2  &right_pinky_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C1R3  &right_pinky_tap KEY_RH_C2R3  &right_pinky_tap KEY_RH_C3R3  &right_pinky_tap KEY_RH_C4R3  &right_pinky_tap KEY_RH_C5R3  &right_pinky_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_pinky_tap KEY_RH_C1R4  &RightPinkyIndex  &RightPinkyMiddy  &RightPinkyRingy  &none  &right_pinky_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_T3  &right_pinky_tap KEY_RH_T2  &mo LAY_RH_T1  &right_pinky_tap KEY_RH_C1R5  &right_pinky_tap KEY_RH_C2R5  &right_pinky_tap KEY_RH_C3R5  &right_pinky_tap KEY_RH_C4R5  &right_pinky_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mo LAY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_pinky_tap KEY_RH_C2R6  &right_pinky_tap KEY_RH_C3R6  &right_pinky_tap KEY_RH_C4R6  &right_pinky_tap KEY_RH_C5R6  &trans
+&trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C2R1  &right_pinky_tap KEY_RH_C3R1  &right_pinky_tap KEY_RH_C4R1  &right_pinky_tap KEY_RH_C5R1  &right_pinky_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C1R2  &right_pinky_tap KEY_RH_C2R2  &right_pinky_tap KEY_RH_C3R2  &right_pinky_tap KEY_RH_C4R2  &right_pinky_tap KEY_RH_C5R2  &right_pinky_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C1R3  &right_pinky_tap KEY_RH_C2R3  &right_pinky_tap KEY_RH_C3R3  &right_pinky_tap KEY_RH_C4R3  &right_pinky_tap KEY_RH_C5R3  &right_pinky_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_pinky_tap KEY_RH_C1R4  &RightPinkyIndex  &RightPinkyMiddy  &RightPinkyRingy  &none  &right_pinky_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_T3  &right_pinky_tap KEY_RH_T2  &mo LAY_RH_T1  &right_pinky_tap KEY_RH_C1R5  &right_pinky_tap KEY_RH_C2R5  &right_pinky_tap KEY_RH_C3R5  &right_pinky_tap KEY_RH_C4R5  &right_pinky_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_pinky_tap KEY_RH_C2R6  &right_pinky_tap KEY_RH_C3R6  &right_pinky_tap KEY_RH_C4R6  &right_pinky_tap KEY_RH_C5R6  &trans
             >;
         };
 
@@ -10563,19 +10546,13 @@ macros {
 
         layer_Number {
             bindings = <
-&none  &none  &none  &none  &none  &kp A  &kp B  &kp C  &kp D  &kp E  &none  &kp ESC  &kp INS  &kp LS(TAB)  &kp DEL  &none  &kp LS(BSLH)  &kp LS(N3)  &kp LS(N4)  &kp LS(N6)  &kp LS(GRAVE)  &kp LS(N1)  &none  &kp RET  &kp SPACE  &kp TAB  &kp BSPC  &kp N0  &kp LS(G)  &kp N7  &kp N8  &kp N9  &kp LS(SEMI)  &kp LS(N5)  &sk LSHFT  &kp LEFT_PINKY_MOD  &kp LEFT_RINGY_MOD  &kp LEFT_MIDDY_MOD  &kp LEFT_INDEX_MOD  &kp X  &kp K  &kp N4  &kp N5  &kp N6  &kp MINUS  &kp LS(EQUAL)  &kp E  &select_all  &select_line  &select_word  &kp _FIND  &kp F  &none  &none  &none  &kp LS(COMMA)  &kp EQUAL  &kp COMMA  &kp J  &kp N1  &kp N2  &kp N3  &kp FSLH  &kp LS(N8)  &kp LS(MINUS)  &kp _UNDO  &kp _REDO  &kp _FIND_PREV  &kp _FIND_NEXT  &none  &none  &tog LAYER_Number  &kp LS(DOT)  &kp DOT  &kp N0  &kp LS(N9)  &kp LBKT  &kp RBKT  &kp LS(N0)  &kp LS(N2)
-            >;
-        };
-
-        layer_Digits {
-            bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp LEFT_PINKY_MOD  &kp LEFT_RINGY_MOD  &kp LEFT_MIDDY_MOD  &kp LEFT_INDEX_MOD  &none  &none  &kp RIGHT_INDEX_MOD  &kp RIGHT_MIDDY_MOD  &kp RIGHT_RINGY_MOD  &kp RIGHT_PINKY_MOD  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Digits  &none  &none  &tog LAYER_Digits  &none  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &kp A  &kp B  &kp C  &kp D  &kp E  &none  &kp ESC  &kp INS  &kp LS(TAB)  &kp DEL  &none  &kp LS(BSLH)  &kp LS(N3)  &kp LS(N4)  &kp LS(N6)  &kp LS(GRAVE)  &kp LS(N1)  &none  &kp RET  &kp SPACE  &kp TAB  &kp BSPC  &kp N0  &kp LS(G)  &kp N7  &kp N8  &kp N9  &kp LS(SEMI)  &kp LS(N5)  &sk LSHFT  &kp LEFT_PINKY_MOD  &kp LEFT_RINGY_MOD  &kp LEFT_MIDDY_MOD  &kp LEFT_INDEX_MOD  &kp X  &kp K  &kp N4  &kp N5  &kp N6  &kp MINUS  &kp LS(EQUAL)  &kp E  &select_all  &select_line  &select_word  &kp _FIND  &kp F  &none  &none  &none  &kp LS(COMMA)  &kp EQUAL  &kp COMMA  &kp J  &kp N1  &kp N2  &kp N3  &kp FSLH  &kp LS(N8)  &kp LS(MINUS)  &kp _UNDO  &kp _REDO  &kp _FIND_PREV  &kp _FIND_NEXT  &none  &tog LAYER_Number  &none  &kp LS(DOT)  &kp DOT  &kp N0  &kp LS(N9)  &kp LBKT  &kp RBKT  &kp LS(N0)  &kp LS(N2)
             >;
         };
 
         layer_Umlaut {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp RA(Q)  &kp RA(P)  &none  &kp RA(Y)  &none  &none  &kp RIGHT_INDEX_MOD  &kp RIGHT_MIDDY_MOD  &kp RIGHT_RINGY_MOD  &kp RA(S)  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Umlaut  &none  &none  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp RA(Q)  &kp RA(P)  &none  &kp RA(Y)  &none  &none  &kp RIGHT_INDEX_MOD  &kp RIGHT_MIDDY_MOD  &kp RIGHT_RINGY_MOD  &kp RA(S)  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Umlaut  &none  &none  &none  &none  &none  &none
             >;
         };
 
@@ -10599,7 +10576,7 @@ macros {
 
         layer_Magic {
             bindings = <
-&bt BT_CLR  &none  &none  &none  &none  &none  &none  &none  &none  &bt BT_CLR_ALL  &to 0  &to LAYER_Dofus_base  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &rgb_ug RGB_SPI  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG  &none  &none  &none  &none  &none  &none  &bootloader  &rgb_ug RGB_SPD  &rgb_ug RGB_SAD  &rgb_ug RGB_HUD  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF  &none  &none  &none  &none  &none  &bootloader  &sys_reset  &none  &none  &none  &none  &none  &bt_2  &bt_3  &none  &none  &none  &none  &none  &none  &none  &none  &none  &sys_reset  &none  &none  &none  &none  &none  &bt_0  &bt_1  &out OUT_USB  &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &bt BT_CLR_ALL  &to 0  &to LAYER_Dofus_base  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &rgb_ug RGB_SPI  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG  &none  &none  &none  &none  &none  &none  &bootloader  &rgb_ug RGB_SPD  &rgb_ug RGB_SAD  &rgb_ug RGB_HUD  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF  &none  &none  &none  &none  &none  &bootloader  &sys_reset  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &sys_reset  &bt BT_CLR  &bt_0  &bt_1  &bt_2  &bt_3  &none  &none  &out OUT_USB  &none  &none  &none  &none  &none  &none  &none  &none
             >;
         };
 
