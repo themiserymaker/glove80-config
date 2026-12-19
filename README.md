@@ -27,14 +27,78 @@ Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
 | Flash                          | `flash.sh` (watches each half's bootloader drive)                     | udisks / any automounter         |
 | Host layout                    | `nix/xkb.nix`; `homeManagerModules.default` sets it for niri          | niri-flake (optional)            |
 
-```
-nix build .#firmware              # committed config/ → result/glove80.uf2
-./build-from-editor.sh            # newest export → config/ → glove80.uf2
-./build-from-editor.sh --flash    # …and copy to each half in bootloader mode
-./flash.sh [file.uf2]             # flash only: Magic + outer home-row key per half
+## Build and flash
+
+### From a Layout Editor change
+
+1. **Import first.** Import `editor/layout.json` into the
+   [Layout Editor](https://my.moergo.com/glove80/) before you change
+   anything. An export from an older copy overwrites the changes made here
+   since then.
+2. **Edit and export.** Make the change in the editor, then export the
+   `.json` to `~/Downloads/engrammer/`. The editor's own `.uf2` is not
+   needed.
+3. **Relink.** Engrammer keeps a second copy of the base layer: the
+   `KEY_`/`LAY_` table in Custom Defined Behaviors and the home row helper
+   layers. After moving base-layer keys, bring them back in line, and put
+   the fingerprint on the keys that hold each layer:
+
+   ```sh
+   python3 scripts/relink.py ~/Downloads/engrammer/"<title>.json"
+   ```
+
+   This rewrites the export in place. `scripts/check_layers.py <json>`
+   prints `ok` when nothing points at a missing layer.
+
+4. **Build.** This takes the newest `.json` in `~/Downloads/engrammer` (or
+   the directory given). It copies the export to `editor/` and renders the
+   keymap, then turns the key decorations into per-key RGB in `config/` and
+   builds `glove80.uf2`:
+
+   ```sh
+   ./build-from-editor.sh [dir] [--exact] [--flash]
+   ```
+
+   - `--exact` sends the decoration colours unchanged. By default they are
+     made vivid, because pastels look white on an LED.
+   - `--flash` runs `flash.sh` after the build.
+   - Keys without a colour are dim grey (`0x202020`). To change that, run
+     `scripts/decorations_to_rgb.py --default RRGGBB` (`000000` = off).
+
+5. **Flash** both halves, as below.
+6. **Commit** `editor/` and `config/`. Then import `editor/layout.json`
+   into the editor again, because relink changed it.
+
+### Rebuild without the editor
+
+```sh
+nix build .#firmware      # the committed config/ → result/glove80.uf2
+./build-podman.sh [ref]   # the same, with podman (zmk ref, default glove80)
 ```
 
-### Nix
+Set `ZMK_REPO=<path to a zmk checkout>` to build its committed but unpushed
+state with `build-podman.sh`.
+
+### Flash
+
+```sh
+./flash.sh [file.uf2] [halves]   # default: glove80.uf2, 2
+```
+
+`flash.sh` waits for each half's bootloader drive and copies the firmware
+onto it. Run it, then for each half in turn (order does not matter):
+
+1. Hold a **Magic** thumb key (upper middle thumb) and tap that half's
+   **outermost home-row key**. The half mounts as a drive. That needs an
+   automounter that mounts under `/run/media/$USER`, such as udisks or
+   udiskie.
+2. Wait for `flashed half N`. The half reboots on its own.
+
+Only flash a `.uf2` built here. The Layout Editor's `.uf2` has no battery
+proxy, no layer report and no per-key RGB. If the right half's battery
+does not show afterwards, re-pair the keyboard.
+
+## Nix (host)
 
 ```nix
 # flake inputs
