@@ -14,7 +14,9 @@ Outputs, in config/:
 
 Colour rules:
   - a key's colour is its decoration background (#RRGGBB or #RRGGBBAA)
-  - no decoration, no background, or alpha 0 -> LED off
+  - a key with no colour (no decoration, no background, or alpha 0):
+      &trans  -> transparent, so the layer below shows through
+      else    -> the dim neutral default (--default, sent unchanged)
   - a layer with no coloured key gets no rgbmap: the board is dark there
   - pastel UI colours look white on an LED, so by default the hue is kept
     and saturation/value are raised; --exact sends the colour unchanged
@@ -34,17 +36,20 @@ KEYS = 80
 # as white/grey rather than tinted.
 MIN_SAT = 0.9
 GREY_SAT = 0.12
+# Colour of a key the editor left undecorated: neutral, well below the
+# decorated keys (which --vivid raises to full value).
+DEFAULT = 0x202020
 
 
 def colour(background, exact):
-    """Decoration background -> 0xRRGGBB int, or 0 for off."""
+    """Decoration background -> 0xRRGGBB int, or None when it sets no colour."""
     if not background:
-        return 0
+        return None
     m = re.fullmatch(r"#?([0-9a-fA-F]{6})([0-9a-fA-F]{2})?", background.strip())
     if not m:
-        return 0
+        return None
     if m.group(2) is not None and int(m.group(2), 16) == 0:
-        return 0
+        return None
     rgb = int(m.group(1), 16)
     if exact:
         return rgb
@@ -81,19 +86,28 @@ def node_name(layer):
     return "rgb_" + re.sub(r"[^A-Za-z0-9_]", "_", layer)
 
 
-def rgb_section(layout, exact):
+def ug_binding(key, exact, default):
+    """One key's underglow binding."""
+    c = colour((key.get("decoration") or {}).get("background"), exact)
+    if c is not None:
+        return f"&ug 0x{c:06X}"
+    if key.get("value") == "&trans":
+        return "&trans"
+    return f"&ug 0x{default:06X}"
+
+
+def rgb_section(layout, exact, default=DEFAULT):
     names = layout["layer_names"]
     blocks = []
     for name, keys in zip(names, layout["layers"]):
         if len(keys) != KEYS:
             sys.exit(f"layer {name}: {len(keys)} keys, expected {KEYS}")
-        colours = [colour((k.get("decoration") or {}).get("background"), exact) for k in keys]
-        if not any(colours):
+        decorated = [colour((k.get("decoration") or {}).get("background"), exact) for k in keys]
+        if not any(decorated):
             continue
-        rows = [colours[i : i + 10] for i in range(0, KEYS, 10)]
-        body = "\n".join(
-            "          " + " ".join(f"&ug 0x{c:06X}" for c in row) for row in rows
-        )
+        bindings = [ug_binding(k, exact, default) for k in keys]
+        rows = [bindings[i : i + 10] for i in range(0, KEYS, 10)]
+        body = "\n".join("          " + " ".join(row) for row in rows)
         blocks.append(
             f"      {node_name(name)} {{\n"
             f"        bindings = <\n{body}\n        >;\n"
@@ -121,6 +135,12 @@ def main():
     ap.add_argument("keymap", type=Path)
     ap.add_argument("--config", type=Path, default=Path(__file__).resolve().parent.parent / "config")
     ap.add_argument("--exact", action="store_true", help="send decoration colours unchanged")
+    ap.add_argument(
+        "--default",
+        type=lambda v: int(v.removeprefix("#").removeprefix("0x"), 16),
+        default=DEFAULT,
+        help=f"RRGGBB for undecorated keys (default {DEFAULT:06X}; 000000 = off)",
+    )
     args = ap.parse_args()
 
     layout = json.loads(args.json.read_text())
@@ -129,7 +149,7 @@ def main():
     start, end = keymap.find(BEGIN), keymap.find(END)
     if start < 0 or end < 0:
         sys.exit("keymap has no PER-KEY-RGB section markers (not a Glorious Engrammer export?)")
-    section, lit, total = rgb_section(layout, args.exact)
+    section, lit, total = rgb_section(layout, args.exact, args.default)
     keymap = keymap[:start] + section + keymap[end + len(END) :]
     (args.config / "glove80.keymap").write_text(keymap)
 
