@@ -4,7 +4,7 @@
   "firmware_api_version": "1",
   "locale": "en-US",
   "uuid": "",
-  "parent_uuid": "bb181b01-cadd-43af-bc7f-0203e4a8bf5c",
+  "parent_uuid": "f7109808-06a5-44e4-bb6e-475e427d001b",
   "unlisted": false,
   "date": 1797792187,
   "creator": "miserymaker",
@@ -801,13 +801,37 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N7"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N8"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N9"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&none"
@@ -869,7 +893,37 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N4"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N5"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N6"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&none"
@@ -881,22 +935,36 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "I"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "E"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "S"
+          }
+        ]
       },
       {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "SEMI"
+          }
+        ]
       },
       {
         "value": "&none"
@@ -923,19 +991,51 @@
         }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "RET"
+          }
+        ],
+        "decoration": {
+          "background": "#d1c4e9"
+        }
       },
       {
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N1"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N2"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N3"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&none"
@@ -982,7 +1082,15 @@
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "KP_N0"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&none"
@@ -7581,7 +7689,10 @@
           {
             "value": "N7"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7589,7 +7700,10 @@
           {
             "value": "N8"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7597,7 +7711,10 @@
           {
             "value": "N9"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7707,7 +7824,10 @@
           {
             "value": "N4"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7715,7 +7835,10 @@
           {
             "value": "N5"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7723,7 +7846,10 @@
           {
             "value": "N6"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7868,7 +7994,10 @@
           {
             "value": "N1"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7876,7 +8005,10 @@
           {
             "value": "N2"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -7884,7 +8016,10 @@
           {
             "value": "N3"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8014,7 +8149,10 @@
           {
             "value": "N0"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
