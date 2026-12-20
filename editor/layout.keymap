@@ -1128,9 +1128,9 @@
   #define KEY_RH_T6 0
   #define KEY_RH_T5 BACKSPACE
   #define LAY_RH_T5 LAYER_Umlaut
-  #define KEY_RH_T4 MINUS
+  #define KEY_RH_T4 SLASH
   #define LAY_RH_T4 LAYER_Symbol
-  #define KEY_RH_C2R6 SLASH
+  #define KEY_RH_C2R6 MINUS
   #define KEY_RH_C3R6 LBKT
   #define KEY_RH_C4R6 RBKT
   #define KEY_RH_C5R6 GRAVE
@@ -10583,7 +10583,7 @@ macros {
 
         layer_Dvorak {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &magic LAYER_Magic 0  &kp PG_DN  &caps_word  &magic LAYER_Magic 0  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &none  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Number TAB  &kp PG_UP  &key_repeat  &thumb LAYER_Umlaut BACKSPACE  &thumb LAYER_Symbol MINUS  &kp SLASH  &kp LBKT  &kp RBKT  &kp GRAVE  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &magic LAYER_Magic 0  &kp PG_DN  &caps_word  &magic LAYER_Magic 0  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &none  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Number TAB  &kp PG_UP  &key_repeat  &thumb LAYER_Umlaut BACKSPACE  &thumb LAYER_Symbol SLASH  &kp MINUS  &kp LBKT  &kp RBKT  &kp GRAVE  &none
             >;
         };
 
