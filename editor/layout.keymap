@@ -877,7 +877,7 @@
 //#define SHIFT_FORGIVENESS  // requires v24.08-beta or newer firmware
 //#define NATURAL_SCROLLING  // supports "natural scrolling" in macOS
 //#define WORLD_USE_COMPOSE  // use native Compose in place of Unicode
-//#define WORLD_HOST_AZERTY  // host computer is set to AZERTY locale
+//#define WORLD_HOST_AZERTY  // host computer is set to AZERTY UAlocale
 //#define WORLD_SHIFT_NUMBER // apply Shift to type number row digits
 // TIP: Add more setting overrides here instead of editing them below.
 

@@ -36,8 +36,7 @@ Glove80 (left = central) ── BLE: HID · battery ×2 · layer report
    anything. An export from an older copy overwrites the changes made here
    since then.
 2. **Edit and export.** Make the change in the editor, then export the
-   `.json` into `in/` (git-ignored; set it as the browser's download
-   folder, or move the file there). The editor's own `.uf2` is not needed.
+   `.json` into `in/`. The editor's own `.uf2` is not needed.
 3. **Relink.** Engrammer keeps a second copy of the base layer: the
    `KEY_`/`LAY_` table in Custom Defined Behaviors and the home row helper
    layers. After moving base-layer keys, bring them back in line, and put
@@ -119,9 +118,7 @@ What a desktop implements to use the keyboard; nothing here depends on one.
 
 - **Keyboard layout:** `us`, variant `altgr-intl` (`nix/xkb.nix`). The
   firmware lays out the alphas and sends US keycodes; its Umlaut layer sends
-  AltGr+q/p/y/s for ä/ö/ü/ß. Set it per device where the desktop can
-  (Hyprland `device { name = glove80-keyboard … }`, also the wired
-  `moergo-glove80-left-keyboard`); niri can only set it for every keyboard.
+  AltGr+q/p/y/s for ä/ö/ü/ß.
 - **Battery:** two Battery Level characteristics (`0x2A19`) under the
   device: first left, second right.
 - **Active layer** (left half, over BLE only): service
