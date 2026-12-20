@@ -5,7 +5,7 @@ Editor's key decorations, the right half's battery, and the active layer
 reported to the host.
 
 Layout, published in the Layout Editor:
-<https://my.moergo.com/glove80/#/layout/user/f7109808-06a5-44e4-bb6e-475e427d001b>
+<https://my.moergo.com/glove80/#/layout/user/86d5415c-aedb-42aa-ac1e-1014098e4558>
 
 ## Manifest
 
@@ -88,10 +88,12 @@ state with `build-podman.sh`.
 `flash.sh` waits for each half's bootloader drive and copies the firmware
 onto it. Run it, then for each half in turn (order does not matter):
 
-1. Hold a **Magic** thumb key (upper middle thumb) and tap that half's
-   **outermost home-row key**. The half mounts as a drive. That needs an
-   automounter that mounts under `/run/media/$USER`, such as udisks or
-   udiskie.
+1. Each half mounts under `/run/media/$USER`
+   1. Left half: Hold a **Magic** thumb key (upper middle thumb) and tap that half's
+      **outermost home-row key**.
+   2. Right half: For some reason only the default works when the half is turned off:
+      hold the **Magic** key in the bottom right as well as the in the third row and third
+      column and then turn on the half. When successfull the power LED will pulse slowly.
 2. Wait for `flashed half N`. The half reboots on its own.
 
 Only flash a `.uf2` built here. The Layout Editor's `.uf2` has no battery

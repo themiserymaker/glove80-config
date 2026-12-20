@@ -3,8 +3,8 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "",
-  "parent_uuid": "f7109808-06a5-44e4-bb6e-475e427d001b",
+  "uuid": "86d5415c-aedb-42aa-ac1e-1014098e4558",
+  "parent_uuid": "86d5415c-aedb-42aa-ac1e-1014098e4558",
   "unlisted": false,
   "date": 1797792187,
   "creator": "miserymaker",
@@ -284,7 +284,7 @@
         "decoration": {
           "label": "O",
           "icon": "fa-align-left",
-          "background": "#bbdefbff",
+          "background": "#bbdefb",
           "description": "Hold for Alt."
         }
       },
@@ -460,7 +460,10 @@
           {
             "value": "PG_DN"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#ffb9edff"
+        }
       },
       {
         "value": "&caps_word",
@@ -608,12 +611,15 @@
           {
             "value": "PG_UP"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#ffb9edff"
+        }
       },
       {
         "value": "&key_repeat",
         "decoration": {
-          "background": "#6dffd7ff"
+          "background": "#6dfffcff"
         }
       },
       {
@@ -682,41 +688,690 @@
     ],
     [
       {
-        "value": "&none"
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N1"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N2"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N3"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N4"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N5"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N6"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N7"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N8"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N9"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N0"
+          }
+        ]
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "SEMI"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "COMMA"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "DOT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "P"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "Y"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "G"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "C"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "R"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "L"
+          }
+        ]
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftPinky (A, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "A",
+          "icon": "fa-align-left",
+          "background": "#ffcdd2ff",
+          "description": "Hold for Windows key, or Super key on Linux, or Ctrl key on macOS."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftRingy (O, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "O",
+          "icon": "fa-align-left",
+          "background": "#bbdefbff",
+          "description": "Hold for Alt."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftMiddy (E, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "E",
+          "icon": "fa-align-left",
+          "background": "#dcedc8ff",
+          "description": "Hold for Ctrl on Linux and Windows, or Cmd on macOS."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftIndex (U, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "U",
+          "icon": "fa-align-left",
+          "background": "#ffecb3ff",
+          "description": "Hold for Shift."
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "I"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "D"
+          }
+        ]
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&RightIndex (H, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "H",
+          "icon": "fa-align-right",
+          "background": "#ffecb3ff",
+          "description": "Hold for Shift."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&RightMiddy (T, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "T",
+          "icon": "fa-align-right",
+          "background": "#dcedc8ff",
+          "description": "Hold for Ctrl on Linux and Windows, or Cmd on macOS."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&RightRingy (N, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "N",
+          "icon": "fa-align-right",
+          "background": "#bbdefbff",
+          "description": "Hold for Alt."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&RightPinky (S, LAYER_Dvorak)"
+          }
+        ],
+        "decoration": {
+          "label": "S",
+          "icon": "fa-align-right",
+          "background": "#ffcdd2ff",
+          "description": "Hold for Windows key, or Super key on Linux, or Ctrl key on macOS."
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "SQT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "Q"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "J"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "K"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "X"
+          }
+        ]
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&thumb LAYER_Function ESC"
+          }
+        ],
+        "decoration": {
+          "label": "Esc",
+          "icon": "tb-variable-plus",
+          "background": "#d1c4e9ff",
+          "description": "Hold for Function layer. Tap for Escape."
+        }
+      },
+      {
+        "value": "&magic",
+        "decoration": {
+          "background": "#8ad3a2"
+        }
       },
       {
         "value": "&none"
       },
       {
-        "value": "&none"
+        "value": "&caps_word",
+        "decoration": {
+          "background": "#ffb884ff"
+        }
       },
       {
-        "value": "&none"
+        "value": "&magic",
+        "decoration": {
+          "background": "#8ad3a2"
+        }
       },
       {
-        "value": "&none"
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&thumb LAYER_System ENTER"
+          }
+        ],
+        "decoration": {
+          "label": "Enter",
+          "icon": "fa-ankh",
+          "background": "#d1c4e9ff",
+          "description": "Hold for System layer. Tap for Enter."
+        }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "B"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "M"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "W"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "V"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "Z"
+          }
+        ]
       },
       {
-        "value": "&none"
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
       },
       {
-        "value": "&none"
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
       },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "BSLH"
+          }
+        ]
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&parang_left"
+          }
+        ],
+        "decoration": {
+          "label": "( <",
+          "description": "Parang: Tap for parenthesis, shift-tap for angle bracket."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&parang_right"
+          }
+        ],
+        "decoration": {
+          "label": ") >",
+          "description": "Parang: Tap for parenthesis, shift-tap for angle bracket."
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "EQUAL"
+          }
+        ]
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&space LAYER_Cursor SPACE"
+          }
+        ],
+        "decoration": {
+          "label": "Space",
+          "icon": "tb-activity",
+          "background": "#d1c4e9ff",
+          "description": "Hold for Cursor layer. Tap for Spacebar."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&thumb LAYER_Number TAB"
+          }
+        ],
+        "decoration": {
+          "label": "Tab",
+          "icon": "tb-numbers",
+          "background": "#d1c4e9ff",
+          "description": "Hold for Number layer. Tap for Tab."
+        }
+      },
+      {
+        "value": "&tog",
+        "params": [
+          {
+            "value": 2
+          }
+        ],
+        "decoration": {
+          "icon": "fa-gamepad",
+          "background": "#ff9fe0ff"
+        }
+      },
+      {
+        "value": "&key_repeat",
+        "decoration": {
+          "background": "#6dffd7ff"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&thumb LAYER_Umlaut BACKSPACE"
+          }
+        ],
+        "decoration": {
+          "label": "Bksp",
+          "icon": "fa-align-justify",
+          "background": "#d1c4e9ff",
+          "description": "Hold for Digits layer. Tap for Backspace."
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&thumb LAYER_Symbol SLASH"
+          }
+        ],
+        "decoration": {
+          "label": "/ or ?",
+          "icon": "fa-austral-sign",
+          "background": "#d1c4e9",
+          "description": "Symbol layer or slash"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "MINUS"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LBKT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "RBKT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "GRAVE"
+          }
+        ]
+      },
+      {
+        "value": "&none",
+        "decoration": {
+          "background": "#8effd4ff"
+        }
+      }
+    ],
+    [
       {
         "value": "&none"
       },
@@ -758,7 +1413,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1ff"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -769,7 +1424,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -780,7 +1435,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -791,7 +1446,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -801,37 +1456,13 @@
         "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N7"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N8"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
+        "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N9"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
+        "value": "&none"
       },
       {
         "value": "&none"
@@ -850,7 +1481,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -861,7 +1492,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -872,7 +1503,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
       },
       {
@@ -883,276 +1514,8 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ff8c8cff"
         }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N4"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N5"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N6"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "I"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "E"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "S"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "SEMI"
-          }
-        ]
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&magic",
-        "decoration": {
-          "background": "#8ad3a2"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&magic",
-        "decoration": {
-          "background": "#8ad3a2"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "RET"
-          }
-        ],
-        "decoration": {
-          "background": "#d1c4e9"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N1"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N2"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N3"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&tog",
-        "params": [
-          {
-            "value": 2
-          }
-        ],
-        "decoration": {
-          "background": "#8ad3a2"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "KP_N0"
-          }
-        ],
-        "decoration": {
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      }
-    ],
-    [
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
       },
       {
         "value": "&none"
@@ -1186,7 +1549,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1ff"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1197,7 +1560,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1208,7 +1571,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1219,7 +1582,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1230,7 +1593,7 @@
           }
         ],
         "decoration": {
-          "background": "#9f41c1"
+          "background": "#ffcdd2"
         }
       },
       {
@@ -1262,7 +1625,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1273,7 +1636,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1284,7 +1647,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1295,8 +1658,42 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F23"
+          }
+        ],
+        "decoration": {
+          "background": "#ff9565ff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F24"
+          }
+        ],
+        "decoration": {
+          "background": "#ff9565ff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
       },
       {
         "value": "&none"
@@ -1330,7 +1727,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1341,7 +1738,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1352,7 +1749,7 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
       },
       {
@@ -1363,62 +1760,8 @@
           }
         ],
         "decoration": {
-          "background": "#00dde1"
+          "background": "#bbdefb"
         }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
       },
       {
         "value": "&kp",
@@ -1428,7 +1771,7 @@
           }
         ],
         "decoration": {
-          "background": "#fae000ff"
+          "background": "#dcedc8"
         }
       },
       {
@@ -1444,7 +1787,7 @@
           }
         ],
         "decoration": {
-          "background": "#fae000"
+          "background": "#dcedc8"
         }
       },
       {
@@ -8742,7 +9085,10 @@
           {
             "value": "F7"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8750,7 +9096,10 @@
           {
             "value": "F8"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8758,7 +9107,10 @@
           {
             "value": "F9"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8766,7 +9118,10 @@
           {
             "value": "F10"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#3ea8ffff"
+        }
       },
       {
         "value": "&kp",
@@ -8774,7 +9129,10 @@
           {
             "value": "F13"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#3ea8ffff"
+        }
       },
       {
         "value": "&sk",
@@ -8868,7 +9226,10 @@
           {
             "value": "F4"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8876,7 +9237,10 @@
           {
             "value": "F5"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8884,7 +9248,10 @@
           {
             "value": "F6"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -8892,7 +9259,10 @@
           {
             "value": "F11"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#3ea8ffff"
+        }
       },
       {
         "value": "&kp",
@@ -8900,7 +9270,10 @@
           {
             "value": "F14"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#3ea8ffff"
+        }
       },
       {
         "value": "&none"
@@ -9034,7 +9407,10 @@
           {
             "value": "F1"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -9042,7 +9418,10 @@
           {
             "value": "F2"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -9050,7 +9429,10 @@
           {
             "value": "F3"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#bbdefb"
+        }
       },
       {
         "value": "&kp",
@@ -9058,7 +9440,10 @@
           {
             "value": "F12"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#3ea8ffff"
+        }
       },
       {
         "value": "&kp",
@@ -9066,7 +9451,10 @@
           {
             "value": "F15"
           }
-        ]
+        ],
+        "decoration": {
+          "background": "#3ea8ffff"
+        }
       },
       {
         "value": "&none"

@@ -10589,13 +10589,13 @@ macros {
 
         layer_Dofus_base {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &kp KP_N7  &kp KP_N8  &kp KP_N9  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &kp KP_N4  &kp KP_N5  &kp KP_N6  &none  &none  &none  &kp I  &kp E  &kp S  &kp SEMI  &none  &none  &magic LAYER_Magic 0  &none  &none  &magic LAYER_Magic 0  &kp RET  &none  &kp KP_N1  &kp KP_N2  &kp KP_N3  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Dofus_combat  &none  &none  &kp KP_N0  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &magic LAYER_Magic 0  &none  &caps_word  &magic LAYER_Magic 0  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &none  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Number TAB  &tog LAYER_Dofus_combat  &key_repeat  &thumb LAYER_Umlaut BACKSPACE  &thumb LAYER_Symbol SLASH  &kp MINUS  &kp LBKT  &kp RBKT  &kp GRAVE  &none
             >;
         };
 
         layer_Dofus_combat {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp Z  &none  &none  &none  &none  &none  &none  &none  &kp N5  &kp N6  &kp N7  &kp N8  &none  &none  &none  &none  &none  &none  &none  &none  &kp N9  &kp N0  &kp MINUS  &kp EQUAL  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp LCTRL  &kp LS(LCTRL)  &trans  &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &none  &none  &none  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp Z  &none  &none  &none  &none  &none  &none  &none  &kp N5  &kp N6  &kp N7  &kp N8  &none  &kp F23  &kp F24  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N9  &kp N0  &kp MINUS  &kp EQUAL  &kp LCTRL  &kp LS(LCTRL)  &trans  &none  &none  &none  &none  &none  &none  &none  &none
             >;
         };
 
