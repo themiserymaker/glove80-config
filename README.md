@@ -5,7 +5,7 @@ Editor's key decorations, the right half's battery, and the active layer
 reported to the host.
 
 Layout, published in the Layout Editor:
-<https://my.moergo.com/glove80/#/layout/user/86d5415c-aedb-42aa-ac1e-1014098e4558>
+<https://my.moergo.com/glove80/#/layout/user/cc6cf99d-96f3-4889-9f62-f2cb39690dbe>
 
 ## Manifest
 

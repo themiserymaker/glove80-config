@@ -62,23 +62,24 @@
 
 /* Automatically generated layer name defines */
 #define LAYER_Dvorak 0
-#define LAYER_Dofus_base 1
-#define LAYER_Dofus_combat 2
-#define LAYER_LeftPinky 3
-#define LAYER_LeftRingy 4
-#define LAYER_LeftMiddy 5
-#define LAYER_LeftIndex 6
-#define LAYER_RightIndex 7
-#define LAYER_RightMiddy 8
-#define LAYER_RightRingy 9
-#define LAYER_RightPinky 10
-#define LAYER_Cursor 11
-#define LAYER_Number 12
-#define LAYER_Umlaut 13
-#define LAYER_Function 14
-#define LAYER_Symbol 15
-#define LAYER_System 16
-#define LAYER_Magic 17
+#define LAYER_Dofus_Base 1
+#define LAYER_Dofus_Combat 2
+#define LAYER_Dofus_Overworld 3
+#define LAYER_LeftPinky 4
+#define LAYER_LeftRingy 5
+#define LAYER_LeftMiddy 6
+#define LAYER_LeftIndex 7
+#define LAYER_RightIndex 8
+#define LAYER_RightMiddy 9
+#define LAYER_RightRingy 10
+#define LAYER_RightPinky 11
+#define LAYER_Cursor 12
+#define LAYER_Number 13
+#define LAYER_Umlaut 14
+#define LAYER_Function 15
+#define LAYER_Symbol 16
+#define LAYER_System 17
+#define LAYER_Magic 18
 
 /* To deal with the situation where there is no Lower layer, to keep &lower happy */
 #ifndef LAYER_Lower
@@ -232,32 +233,46 @@
         layer-id = <LAYER_Dvorak>;
       };
 
-      rgb_Dofus_base {
+      rgb_Dofus_Base {
         bindings = <
           &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x19FFA8
           &ug 0x19FFA8 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0xFF1930 &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x202020
           &ug 0x202020 &ug 0xFFC619 &ug 0x96FF19 &ug 0x1997FF &ug 0xFF1930 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x202020 &ug 0x202020 &ug 0x202020
-          &ug 0x202020 &ug 0x202020 &ug 0x6A19FF &ug 0x19FF65 &ug 0x202020 &ug 0xFF7B19 &ug 0x19FF65 &ug 0x6A19FF &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x6A19FF &ug 0x19FF65 &ug 0xFF19B5 &ug 0xFF7B19 &ug 0x19FF65 &ug 0x6A19FF &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x19FFA8 &ug 0x19FFA8 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x6A19FF
           &ug 0x6A19FF &ug 0xFF19B5 &ug 0x19FFC0 &ug 0x6A19FF &ug 0x6A19FF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x19FFA8
         >;
-        layer-id = <LAYER_Dofus_base>;
+        layer-id = <LAYER_Dofus_Base>;
       };
 
-      rgb_Dofus_combat {
+      rgb_Dofus_Combat {
         bindings = <
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0x202020 &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x1997FF &ug 0x1997FF &ug 0x1997FF &ug 0x1997FF &ug 0xFF1930
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x1997FF &ug 0x1997FF &ug 0x1997FF
-          &ug 0x1997FF &ug 0x202020 &ug 0xFF6119 &ug 0xFF6119 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x1997FF &ug 0xFF19E8 &ug 0xFF6119 &ug 0xFF6119 &ug 0x7F19FF &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
           &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x1997FF &ug 0x1997FF &ug 0x1997FF &ug 0x1997FF &ug 0x96FF19
           &ug 0x96FF19 &ug 0x000000 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
         >;
-        layer-id = <LAYER_Dofus_combat>;
+        layer-id = <LAYER_Dofus_Combat>;
+      };
+
+      rgb_Dofus_Overworld {
+        bindings = <
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0xFF1919 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x7F19FF &ug 0x1997FF &ug 0x96FF19 &ug 0xFFC619 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0xCC19FF &ug 0xCC19FF &ug 0xCC19FF
+          &ug 0xCC19FF &ug 0x202020 &ug 0xFF6119 &ug 0xFF6119 &ug 0x000000 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+          &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x19FFBD &ug 0x19FFBD &ug 0x19FFBD &ug 0x19FFBD &ug 0x89FF19
+          &ug 0x89FF19 &ug 0x89FF19 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020 &ug 0x202020
+        >;
+        layer-id = <LAYER_Dofus_Overworld>;
       };
 
       rgb_LeftPinky {
@@ -10478,15 +10493,21 @@ macros {
             >;
         };
 
-        layer_Dofus_base {
+        layer_Dofus_Base {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &magic LAYER_Magic 0  &none  &caps_word  &magic LAYER_Magic 0  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &none  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Number TAB  &tog LAYER_Dofus_combat  &key_repeat  &thumb LAYER_Umlaut BACKSPACE  &thumb LAYER_Symbol SLASH  &kp MINUS  &kp LBKT  &kp RBKT  &kp GRAVE  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none  &none  &kp SEMI  &kp COMMA  &kp DOT  &kp P  &kp Y  &kp F  &kp G  &kp C  &kp R  &kp L  &none  &none  &LeftPinky (A, LAYER_Dvorak)  &LeftRingy (O, LAYER_Dvorak)  &LeftMiddy (E, LAYER_Dvorak)  &LeftIndex (U, LAYER_Dvorak)  &kp I  &kp D  &RightIndex (H, LAYER_Dvorak)  &RightMiddy (T, LAYER_Dvorak)  &RightRingy (N, LAYER_Dvorak)  &RightPinky (S, LAYER_Dvorak)  &none  &none  &kp SQT  &kp Q  &kp J  &kp K  &kp X  &thumb LAYER_Function ESC  &magic LAYER_Magic 0  &tog LAYER_Dofus_Overworld  &caps_word  &magic LAYER_Magic 0  &thumb LAYER_System ENTER  &kp B  &kp M  &kp W  &kp V  &kp Z  &none  &none  &kp BSLH  &parang_left  &parang_right  &kp EQUAL  &space LAYER_Cursor SPACE  &thumb LAYER_Number TAB  &tog LAYER_Dofus_Combat  &key_repeat  &thumb LAYER_Umlaut BACKSPACE  &thumb LAYER_Symbol SLASH  &kp MINUS  &kp LBKT  &kp RBKT  &kp GRAVE  &none
             >;
         };
 
-        layer_Dofus_combat {
+        layer_Dofus_Combat {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &none  &none  &none  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp Z  &none  &none  &none  &none  &none  &none  &none  &kp N5  &kp N6  &kp N7  &kp N8  &none  &kp F23  &kp F24  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N9  &kp N0  &kp MINUS  &kp EQUAL  &kp LCTRL  &kp LS(LCTRL)  &trans  &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &none  &none  &none  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &none  &none  &none  &none  &none  &none  &kp N1  &kp N2  &kp N3  &kp N4  &kp Z  &none  &none  &none  &none  &none  &none  &none  &kp N5  &kp N6  &kp N7  &kp N8  &kp F9  &kp F23  &kp F24  &kp LS(N5)  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp N9  &kp N0  &kp MINUS  &kp EQUAL  &kp LCTRL  &kp LS(LCTRL)  &trans  &none  &none  &none  &none  &none  &none  &none  &none
+            >;
+        };
+
+        layer_Dofus_Overworld {
+            bindings = <
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp F1  &kp F2  &kp F3  &kp F4  &none  &none  &none  &none  &none  &none  &none  &none  &kp F5  &kp F6  &kp F7  &kp F8  &none  &none  &none  &none  &none  &none  &none  &none  &kp LS(N5)  &LeftRingy (L, LAYER_Dofus_Overworld)  &LeftMiddy (Y, LAYER_Dofus_Overworld)  &LeftIndex (W, LAYER_Dofus_Overworld)  &none  &none  &none  &none  &none  &none  &none  &none  &kp T  &kp LA(SEMI)  &kp LA(B)  &kp SEMI  &none  &kp F23  &kp F24  &trans  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &kp I  &kp E  &kp A  &kp U  &kp SPACE  &kp LC(V)  &kp RET  &none  &none  &none  &none  &none  &none  &none  &none
             >;
         };
 
@@ -10576,7 +10597,7 @@ macros {
 
         layer_Magic {
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &bt BT_CLR_ALL  &to 0  &to LAYER_Dofus_base  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &rgb_ug RGB_SPI  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG  &none  &none  &none  &none  &none  &none  &bootloader  &rgb_ug RGB_SPD  &rgb_ug RGB_SAD  &rgb_ug RGB_HUD  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF  &none  &none  &none  &none  &none  &bootloader  &sys_reset  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &sys_reset  &bt BT_CLR  &bt_0  &bt_1  &bt_2  &bt_3  &none  &none  &out OUT_USB  &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &bt BT_CLR_ALL  &to 0  &to LAYER_Dofus_Base  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &rgb_ug RGB_SPI  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG  &none  &none  &none  &none  &none  &none  &bootloader  &rgb_ug RGB_SPD  &rgb_ug RGB_SAD  &rgb_ug RGB_HUD  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF  &none  &none  &none  &none  &none  &bootloader  &sys_reset  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &sys_reset  &bt BT_CLR  &bt_0  &bt_1  &bt_2  &bt_3  &none  &none  &out OUT_USB  &none  &none  &none  &none  &none  &none  &none  &none
             >;
         };
 

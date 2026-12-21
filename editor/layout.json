@@ -3,8 +3,8 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "86d5415c-aedb-42aa-ac1e-1014098e4558",
-  "parent_uuid": "86d5415c-aedb-42aa-ac1e-1014098e4558",
+  "uuid": "",
+  "parent_uuid": "cc6cf99d-96f3-4889-9f62-f2cb39690dbe",
   "unlisted": false,
   "date": 1797792187,
   "creator": "miserymaker",
@@ -35,8 +35,9 @@
   "layout_parameters": {},
   "layer_names": [
     "Dvorak",
-    "Dofus_base",
-    "Dofus_combat",
+    "Dofus_Base",
+    "Dofus_Combat",
+    "Dofus_Overworld",
     "LeftPinky",
     "LeftRingy",
     "LeftMiddy",
@@ -1138,7 +1139,15 @@
         }
       },
       {
-        "value": "&none"
+        "value": "&tog",
+        "params": [
+          {
+            "value": 3
+          }
+        ],
+        "decoration": {
+          "background": "#ff9fe0"
+        }
       },
       {
         "value": "&caps_word",
@@ -1662,7 +1671,16 @@
         }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F9"
+          }
+        ],
+        "decoration": {
+          "label": "end turn",
+          "background": "#ff58eeff"
+        }
       },
       {
         "value": "&kp",
@@ -1687,7 +1705,21 @@
         }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N5"
+              }
+            ]
+          }
+        ],
+        "decoration": {
+          "background": "#c597ff",
+          "description": "creature mode"
+        }
       },
       {
         "value": "&none"
@@ -1796,6 +1828,486 @@
           "icon": "io-finger-print",
           "color": "#ffffff",
           "background": "#000000ff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      }
+    ],
+    [
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F1"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F2"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F3"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F4"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F5"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F6"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F7"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F8"
+          }
+        ],
+        "decoration": {
+          "background": "#ff8c8cff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N5"
+              }
+            ]
+          }
+        ],
+        "decoration": {
+          "background": "#c597ffff",
+          "description": "activate creature mode"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftRingy (L, LAYER_Dofus_Overworld)"
+          }
+        ],
+        "decoration": {
+          "background": "#bbdefb",
+          "description": "tab to show combat map, hold for alt\n"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftMiddy (Y, LAYER_Dofus_Overworld)"
+          }
+        ],
+        "decoration": {
+          "background": "#dcedc8",
+          "description": "tab to show interactive elements, hold for ctrl"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&LeftIndex (W, LAYER_Dofus_Overworld)"
+          }
+        ],
+        "decoration": {
+          "background": "#ffecb3",
+          "description": "tab show entity tooltips, hold for shift"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "T"
+          }
+        ],
+        "decoration": {
+          "background": "#eeb2ffff",
+          "description": "dreams"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LA",
+            "params": [
+              {
+                "value": "SEMI"
+              }
+            ]
+          }
+        ],
+        "decoration": {
+          "background": "#eeb2ffff",
+          "description": "dreams map"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LA",
+            "params": [
+              {
+                "value": "B"
+              }
+            ]
+          }
+        ],
+        "decoration": {
+          "background": "#eeb2ffff",
+          "description": "dreams bestiary\n"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "SEMI"
+          }
+        ],
+        "decoration": {
+          "background": "#eeb2ffff",
+          "description": "map\n"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F23"
+          }
+        ],
+        "decoration": {
+          "background": "#ff9565ff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F24"
+          }
+        ],
+        "decoration": {
+          "background": "#ff9565ff"
+        }
+      },
+      {
+        "value": "&trans",
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "I"
+          }
+        ],
+        "decoration": {
+          "background": "#9fdeccff",
+          "description": "open inventory"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "E"
+          }
+        ],
+        "decoration": {
+          "background": "#9fdeccff",
+          "description": "open ensembles"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "A"
+          }
+        ],
+        "decoration": {
+          "background": "#9fdeccff",
+          "description": "open questbook"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "U"
+          }
+        ],
+        "decoration": {
+          "background": "#9fdeccff",
+          "description": "open achievements"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "SPACE"
+          }
+        ],
+        "decoration": {
+          "background": "#c9ff96ff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LC",
+            "params": [
+              {
+                "value": "V"
+              }
+            ]
+          }
+        ],
+        "decoration": {
+          "background": "#c9ff96ff",
+          "description": "paste"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "RET"
+          }
+        ],
+        "decoration": {
+          "background": "#c9ff96ff"
         }
       },
       {
@@ -10850,7 +11362,7 @@
         "value": "Custom",
         "params": [
           {
-            "value": "&to LAYER_Dofus_base"
+            "value": "&to LAYER_Dofus_Base"
           }
         ],
         "decoration": {
