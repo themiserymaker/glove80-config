@@ -65,15 +65,15 @@
 #define LAYER_Dofus_Base 1
 #define LAYER_Dofus_Combat 2
 #define LAYER_Dofus_Overworld 3
-#define LAYER_Digits 4
-#define LAYER_LeftPinky 5
-#define LAYER_LeftRingy 6
-#define LAYER_LeftMiddy 7
-#define LAYER_LeftIndex 8
-#define LAYER_RightIndex 9
-#define LAYER_RightMiddy 10
-#define LAYER_RightRingy 11
-#define LAYER_RightPinky 12
+#define LAYER_LeftPinky 4
+#define LAYER_LeftRingy 5
+#define LAYER_LeftMiddy 6
+#define LAYER_LeftIndex 7
+#define LAYER_RightIndex 8
+#define LAYER_RightMiddy 9
+#define LAYER_RightRingy 10
+#define LAYER_RightPinky 11
+#define LAYER_Digits 12
 #define LAYER_Cursor 13
 #define LAYER_Number 14
 #define LAYER_Umlaut 15
@@ -10608,12 +10608,6 @@ macros {
             >;
         };
 
-        layer_Digits {
-            bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &LeftPinky (N1, LAYER_Digits)  &LeftRingy (N2, LAYER_Digits)  &LeftMiddy (N3, LAYER_Digits)  &LeftIndex (N4, LAYER_Digits)  &kp N5  &kp N6  &RightIndex (N7, LAYER_Digits)  &RightMiddy (N8, LAYER_Digits)  &RightRingy (N9, LAYER_Digits)  &RightPinky (N0, LAYER_Digits)  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Digits  &none  &none  &tog LAYER_Digits  &none  &none  &none  &none  &none  &none
-            >;
-        };
-
         layer_LeftPinky {
             bindings = <
 &left_pinky_tap KEY_LH_C6R1  &left_pinky_tap KEY_LH_C5R1  &left_pinky_tap KEY_LH_C4R1  &left_pinky_tap KEY_LH_C3R1  &left_pinky_tap KEY_LH_C2R1  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R2  &left_pinky_tap KEY_LH_C5R2  &left_pinky_tap KEY_LH_C4R2  &left_pinky_tap KEY_LH_C3R2  &left_pinky_tap KEY_LH_C2R2  &left_pinky_tap KEY_LH_C1R2  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R3  &left_pinky_tap KEY_LH_C5R3  &left_pinky_tap KEY_LH_C4R3  &left_pinky_tap KEY_LH_C3R3  &left_pinky_tap KEY_LH_C2R3  &left_pinky_tap KEY_LH_C1R3  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C6R4  &none  &LeftPinkyRingy  &LeftPinkyMiddy  &LeftPinkyIndex  &left_pinky_tap KEY_LH_C1R4  &trans  &kp RIGHT_INDEX_KEY  &kp RIGHT_MIDDY_KEY  &kp RIGHT_RINGY_KEY  &kp RIGHT_PINKY_KEY  &trans  &trans  &left_pinky_tap KEY_LH_C5R5  &left_pinky_tap KEY_LH_C4R5  &left_pinky_tap KEY_LH_C3R5  &left_pinky_tap KEY_LH_C2R5  &left_pinky_tap KEY_LH_C1R5  &mo LAY_LH_T1  &left_pinky_tap KEY_LH_T2  &left_pinky_tap KEY_LH_T3  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &left_pinky_tap KEY_LH_C5R6  &left_pinky_tap KEY_LH_C4R6  &left_pinky_tap KEY_LH_C3R6  &left_pinky_tap KEY_LH_C2R6  &mo LAY_LH_T4  &mo LAY_LH_T5  &mo LAY_LH_T6  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -10659,6 +10653,12 @@ macros {
         layer_RightPinky {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C2R1  &right_pinky_tap KEY_RH_C3R1  &right_pinky_tap KEY_RH_C4R1  &right_pinky_tap KEY_RH_C5R1  &right_pinky_tap KEY_RH_C6R1  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C1R2  &right_pinky_tap KEY_RH_C2R2  &right_pinky_tap KEY_RH_C3R2  &right_pinky_tap KEY_RH_C4R2  &right_pinky_tap KEY_RH_C5R2  &right_pinky_tap KEY_RH_C6R2  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_C1R3  &right_pinky_tap KEY_RH_C2R3  &right_pinky_tap KEY_RH_C3R3  &right_pinky_tap KEY_RH_C4R3  &right_pinky_tap KEY_RH_C5R3  &right_pinky_tap KEY_RH_C6R3  &trans  &kp LEFT_PINKY_KEY  &kp LEFT_RINGY_KEY  &kp LEFT_MIDDY_KEY  &kp LEFT_INDEX_KEY  &trans  &right_pinky_tap KEY_RH_C1R4  &RightPinkyIndex  &RightPinkyMiddy  &RightPinkyRingy  &none  &right_pinky_tap KEY_RH_C6R4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_T3  &right_pinky_tap KEY_RH_T2  &mo LAY_RH_T1  &right_pinky_tap KEY_RH_C1R5  &right_pinky_tap KEY_RH_C2R5  &right_pinky_tap KEY_RH_C3R5  &right_pinky_tap KEY_RH_C4R5  &right_pinky_tap KEY_RH_C5R5  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &right_pinky_tap KEY_RH_T6  &mo LAY_RH_T5  &mo LAY_RH_T4  &right_pinky_tap KEY_RH_C2R6  &right_pinky_tap KEY_RH_C3R6  &right_pinky_tap KEY_RH_C4R6  &right_pinky_tap KEY_RH_C5R6  &trans
+            >;
+        };
+
+        layer_Digits {
+            bindings = <
+&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &left_pinky LEFT_PINKY_MOD N1  &left_ringy LEFT_RINGY_MOD N2  &left_middy LEFT_MIDDY_MOD N3  &left_index LEFT_INDEX_MOD N4  &kp N5  &kp N6  &right_index RIGHT_INDEX_MOD N7  &right_middy RIGHT_MIDDY_MOD N8  &right_ringy RIGHT_RINGY_MOD N9  &right_pinky RIGHT_PINKY_MOD N0  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &tog LAYER_Digits  &none  &none  &tog LAYER_Digits  &none  &none  &none  &none  &none  &none
             >;
         };
 

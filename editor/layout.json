@@ -3,8 +3,8 @@
   "keyboard": "glove80",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "262ec175-73e4-4af7-8eea-1389462a5e56",
-  "parent_uuid": "262ec175-73e4-4af7-8eea-1389462a5e56",
+  "uuid": "",
+  "parent_uuid": "39b142ed-ea48-41a8-8281-f18e47f67af5",
   "unlisted": false,
   "date": 1797894627,
   "creator": "miserymaker",
@@ -36,7 +36,6 @@
     "Dofus_Base",
     "Dofus_Combat",
     "Dofus_Overworld",
-    "Digits",
     "LeftPinky",
     "LeftRingy",
     "LeftMiddy",
@@ -45,6 +44,7 @@
     "RightMiddy",
     "RightRingy",
     "RightPinky",
+    "Digits",
     "Cursor",
     "Number",
     "Umlaut",
@@ -2270,364 +2270,6 @@
         "decoration": {
           "background": "#bbdefb"
         }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      }
-    ],
-    [
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&LeftPinky (N1, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "1",
-          "icon": "fa-align-left",
-          "background": "#ffcdd2"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&LeftRingy (N2, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "2",
-          "icon": "fa-align-left",
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&LeftMiddy (N3, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "3",
-          "icon": "fa-align-left",
-          "background": "#dcedc8"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&LeftIndex (N4, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "4",
-          "icon": "fa-align-left",
-          "background": "#ffecb3"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "N5"
-          }
-        ],
-        "decoration": {
-          "background": "#ee96ffff"
-        }
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "N6"
-          }
-        ],
-        "decoration": {
-          "background": "#ee96ff"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&RightIndex (N7, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "7",
-          "icon": "fa-align-left",
-          "background": "#ffecb3"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&RightMiddy (N8, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "8",
-          "icon": "fa-align-left",
-          "background": "#dcedc8"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&RightRingy (N9, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "9",
-          "icon": "fa-align-left",
-          "background": "#bbdefb"
-        }
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&RightPinky (N0, LAYER_Digits)"
-          }
-        ],
-        "decoration": {
-          "label": "0",
-          "icon": "fa-align-left",
-          "background": "#ffcdd2"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&tog LAYER_Digits"
-          }
-        ],
-        "decoration": {
-          "icon": "io-finger-print",
-          "color": "#ffffff",
-          "background": "#000000ff"
-        }
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "Custom",
-        "params": [
-          {
-            "value": "&tog LAYER_Digits"
-          }
-        ],
-        "decoration": {
-          "icon": "io-finger-print",
-          "color": "#ffffff",
-          "background": "#000000ff"
-        }
-      },
-      {
-        "value": "&none"
       },
       {
         "value": "&none"
@@ -7907,6 +7549,364 @@
       },
       {
         "value": "&trans"
+      }
+    ],
+    [
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&left_pinky LEFT_PINKY_MOD N1"
+          }
+        ],
+        "decoration": {
+          "label": "1",
+          "icon": "fa-align-left",
+          "background": "#ffcdd2"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&left_ringy LEFT_RINGY_MOD N2"
+          }
+        ],
+        "decoration": {
+          "label": "2",
+          "icon": "fa-align-left",
+          "background": "#bbdefb"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&left_middy LEFT_MIDDY_MOD N3"
+          }
+        ],
+        "decoration": {
+          "label": "3",
+          "icon": "fa-align-left",
+          "background": "#dcedc8"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&left_index LEFT_INDEX_MOD N4"
+          }
+        ],
+        "decoration": {
+          "label": "4",
+          "icon": "fa-align-left",
+          "background": "#ffecb3"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N5"
+          }
+        ],
+        "decoration": {
+          "background": "#ee96ffff"
+        }
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "N6"
+          }
+        ],
+        "decoration": {
+          "background": "#ee96ff"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&right_index RIGHT_INDEX_MOD N7"
+          }
+        ],
+        "decoration": {
+          "label": "7",
+          "icon": "fa-align-left",
+          "background": "#ffecb3"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&right_middy RIGHT_MIDDY_MOD N8"
+          }
+        ],
+        "decoration": {
+          "label": "8",
+          "icon": "fa-align-left",
+          "background": "#dcedc8"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&right_ringy RIGHT_RINGY_MOD N9"
+          }
+        ],
+        "decoration": {
+          "label": "9",
+          "icon": "fa-align-left",
+          "background": "#bbdefb"
+        }
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&right_pinky RIGHT_PINKY_MOD N0"
+          }
+        ],
+        "decoration": {
+          "label": "0",
+          "icon": "fa-align-left",
+          "background": "#ffcdd2"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&tog LAYER_Digits"
+          }
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "Custom",
+        "params": [
+          {
+            "value": "&tog LAYER_Digits"
+          }
+        ],
+        "decoration": {
+          "icon": "io-finger-print",
+          "color": "#ffffff",
+          "background": "#000000ff"
+        }
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
+      },
+      {
+        "value": "&none"
       }
     ],
     [
